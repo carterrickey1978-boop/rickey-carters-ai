@@ -3,14 +3,15 @@ import * as V from './vault.js';
 import * as B from './brain.js';
 import * as Voice from './voice.js';
 import * as Off from './offline.js';
-export const VERSION='2026.12.12-1';
+export const VERSION='2026.12.12-2';
 const $=s=>document.querySelector(s);const LS=localStorage;
 function h(tag,a={},...kids){const e=document.createElement(tag);for(const k in a){const v=a[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else if(v===true)e.setAttribute(k,'');else e.setAttribute(k,v)}
   for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}
 const ext=(href,txt)=>h('a',{href,target:'_blank',rel:'noopener noreferrer'},txt);
 function toast(t,ms=2600){const e=$('#toast');e.textContent=t;e.hidden=false;clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,ms)}
 const money=v=>'$'+(v<0.01&&v>0?v.toFixed(4):v.toFixed(2));
-const fmtP=m=>m.tier==='free'?'Free':'$'+m.in+' / $'+m.out+' per 1M tokens';
+const d2=n=>Number.isInteger(n)?String(n):n.toFixed(2);
+const fmtP=m=>m.tier==='free'?'Free':'$'+d2(m.in)+' / $'+d2(m.out)+' per 1M tokens';
 const S={keys:{},models:null,content:null,lessons:null,prompts:null,chats:[],cur:null,busy:false,web:LS.getItem('rca.web')==='1',speak:LS.getItem('rca.speak')!=='0',view:'chat'};
 const KEYS=[
  {k:'openrouter',name:'OpenRouter',need:'Main brain (one key, every top model)',ph:'sk-or-…'},
@@ -79,11 +80,11 @@ function curModel(){const k=LS.getItem('rca.model')||S.models.defaults.mid;retur
 const hasKey=m=>m.provider==='local'||!!S.keys[m.provider];
 const useLocal=()=>curModel().provider==='local'||(!navigator.onLine&&!!Off.ready());
 function setModel(k){LS.setItem('rca.model',k);const m=curModel();if(m.tier==='free'&&!LS.getItem('rca.freeok')){if(!confirm('Free tier privacy warning: Google may use what you send to improve its products, and human reviewers may read it. Use it only for non-private questions. Continue?')){LS.setItem('rca.model',S.models.defaults.mid);return}LS.setItem('rca.freeok','1')}renderChatBar();status()}
-function pickerSheet(){const cur=curModel();const groups={openrouter:'OpenRouter (your main key)',anthropic:'Anthropic direct',openai:'OpenAI direct',xai:'xAI direct',gemini:'Google Gemini direct',geminifree:'Free fallback',local:'On this device'};const box=h('div',{});
+function pickerSheet(){const cur=curModel();const PN={openrouter:'OpenRouter',anthropic:'Anthropic',openai:'OpenAI',xai:'xAI',gemini:'Gemini (paid)',geminifree:'Gemini free-tier'};const groups={openrouter:'OpenRouter (your main key)',anthropic:'Anthropic direct',openai:'OpenAI direct',xai:'xAI direct',gemini:'Google Gemini direct',geminifree:'Free fallback',local:'On this device'};const box=h('div',{});
   box.append(h('h3',{},'Pick a brain'),h('p',{class:'mut'},'Prices are per 1 million tokens (input / output). A typical message is a few thousand tokens, so most replies cost well under a cent to a few cents.'));
   for(const g in groups){const ms=allModels().filter(m=>m.provider===g);if(!ms.length)continue;box.append(h('p',{class:'mut'},h('b',{},groups[g])));
     for(const m of ms){const ok=hasKey(m);box.append(h('button',{class:'mrow'+(m.key===cur.key?' on':''),disabled:!ok,onclick:()=>{closeSheet();setModel(m.key)}},
-      h('div',{},h('div',{},m.label,' ',m.key===S.models.defaults.mid?h('span',{class:'badge gold'},'Default'):null,m.tier==='top'?h('span',{class:'badge'},'Top-tier'):null),h('small',{},m.provider==='local'?'Free · runs on your device':fmtP(m)),m.note?h('small',{},m.note):null,!ok?h('small',{},'Add a '+g+' key in Settings to use this'):null)))}}
+      h('div',{},h('div',{},m.label,' ',m.key===S.models.defaults.mid?h('span',{class:'badge gold'},'Default'):null,m.tier==='top'?h('span',{class:'badge'},'Top-tier'):null),h('small',{},m.provider==='local'?'Free · runs on your device':fmtP(m)),m.note?h('small',{},m.note):null,!ok?h('small',{},'Add your '+PN[g]+' key in Settings to use this'):null)))}}
   const mo=S.models.monthly;box.append(h('div',{class:'card'},h('b',{},'Rough monthly cost'),h('p',{class:'mut'},'Mid-frontier (Sonnet 5.5, Grok 4.7, GPT-6.2 Sol): light use about '+mo.mid.light+', heavy about '+mo.mid.heavy+'. Top-tier (Fable 5.2, GPT-6.2 Astra): light about '+mo.top.light+', heavy about '+mo.top.heavy+'. Estimates from your team\'s research, Dec 5, 2026.')));
   openSheet(box)}
 function openSheet(el){$('#sheetbox').replaceChildren(el,h('button',{class:'btn',onclick:closeSheet},'Close'));$('#sheet').hidden=false}
@@ -123,7 +124,7 @@ function msgEl(m){const e=h('div',{class:'msg '+m.role+(m.err?' err':'')});if(m.
 function retry(){const c=S.cur;if(!c)return;while(c.messages.length&&c.messages[c.messages.length-1].role==='assistant')c.messages.pop();const last=c.messages.pop();if(last)send(last.content)}
 async function send(text,voiced){const ta=$('#inp');text=(text!=null?text:ta.value).trim();if(!text||S.busy)return;const m=useLocal()&&curModel().provider!=='local'?allModels().find(x=>x.provider==='local'):curModel();
   if(!m){toast("You're offline and no on-device model is ready");return}
-  if(m.provider!=='local'&&!hasKey(m)){toast('Add your '+m.provider+' key in Settings first',4000);show('settings');return}
+  if(m.provider!=='local'&&!hasKey(m)){toast('Add your '+({openrouter:'OpenRouter',anthropic:'Anthropic',openai:'OpenAI',xai:'xAI',gemini:'Gemini',geminifree:'Gemini free-tier'}[m.provider])+' key in Settings first',4000);show('settings');return}
   const c=curChat();const hist=c.messages.filter(x=>!x.err);const outgoing=[...hist,{role:'user',content:text}];
   const capMsg=B.capCheck(m,outgoing);if(capMsg){toast(capMsg,6000);return}
   ta.value='';ta.style.height='auto';Voice.ttsUnlock();c.messages.push({role:'user',content:text});if(c.title==='New chat')c.title=text.slice(0,48);
@@ -193,7 +194,7 @@ function renderSettings(){const v=$('#v-settings');const {box,ins}=keyInputs();c
    h('div',{class:'card'},h('h3',{},'Spending'),h('p',{},'This month: ',h('b',{},money(s.usd)),' across '+s.calls+' paid replies (estimate; OpenRouter replies use the exact cost it reports).'),h('label',{class:'f'},'Hard monthly cap in US$ (the app refuses to send past it)'),cap,
     h('div',{class:'row'},h('button',{class:'btn',onclick:()=>{const x=parseFloat(cap.value);if(!(x>0)){toast('Enter a dollar amount');return}B.setCap(x);toast('Cap set to '+money(x));spendLine()}},'Save cap')),
     h('p',{class:'mut'},'Also set a credit limit on your key at ',ext('https://openrouter.ai/settings/keys','openrouter.ai/settings/keys'),' so a stolen key cannot drain your wallet.')),
-   h('div',{class:'card'},h('h3',{},'Prices'),h('div',{class:'md',html:md('| Model | Input / Output per 1M tokens |\n|---|---|\n'+S.models.models.filter(m=>m.provider==='openrouter').map(m=>'| '+m.label+' | $'+m.in+' / $'+m.out+(m.note?' · '+m.note:'')+' |').join('\n')+'\n| Gemini 4 Hydrogen (free tier) | Free, with the privacy warning |')}),h('p',{class:'mut'},S.models.source)),
+   h('div',{class:'card'},h('h3',{},'Prices'),h('div',{class:'md',html:md('| Model | Input / Output per 1M tokens |\n|---|---|\n'+S.models.models.filter(m=>m.provider==='openrouter').map(m=>'| '+m.label+' | $'+d2(m.in)+' / $'+d2(m.out)+(m.note?' · '+m.note:'')+' |').join('\n')+'\n| Gemini 4 Hydrogen (free tier) | Free, with the privacy warning |')}),h('p',{class:'mut'},S.models.source)),
    h('div',{class:'card'},h('h3',{},'Voice'),h('p',{class:'mut'},'Speech-to-text: Groq Whisper on your own key. Used today: '+gu.count+' of 2,000 (free plan: 20 a minute). Replies are read aloud by your device\'s built-in voice.'),
     h('div',{class:'check'},sp,h('label',{for:'sp'},'Read replies aloud after I talk')),h('div',{class:'check'},spa,h('label',{for:'spa'},'Read every reply aloud, even typed ones')),h('label',{class:'f'},'Voice speed'),rate),
    h('div',{class:'card'},h('h3',{},'Offline mode (optional)'),offBox),
