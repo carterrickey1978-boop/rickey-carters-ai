@@ -1,0 +1,1215 @@
+{
+  "schema_version": "1.0.0",
+  "title": "From-Zero AI Mastery Curriculum",
+  "learner": "Rickey Carter",
+  "last_verified": "2026-12-05",
+  "lesson_count": 20,
+  "quiz_question_count": 60,
+  "lessons": [
+    {
+      "id": "L01",
+      "order": 1,
+      "title": "What AI Is: Chatbots, LLMs, Tokens, and Why They Make Things Up",
+      "explanation": "ChatGPT, Grok, Claude, and Gemini are all built on a large language model (LLM). An LLM is a program trained on a huge amount of text. It reads text in small chunks called tokens. A token can be a whole word, part of a word, or a punctuation mark. When you ask it something, it writes the answer one token at a time, each time predicting what most likely comes next. It is not looking facts up in a database while it writes (unless the app is running a web search for you). So it can sound sure of itself and still be wrong. These wrong-but-confident answers are called hallucinations. OpenAI's own research says part of the reason is that training and testing reward a good guess more than an honest 'I don't know.'",
+      "example": "Ask a chatbot for 'the exact view count of the most-watched animated short on TikTok' and it may give you a precise number that it simply made up. For The Deep End, use AI to brainstorm and draft. Check any number, date, name, or quote before you post it.",
+      "trick": "AI predicts. It does not know. Treat every fact it gives you as 'probably right, needs checking.'",
+      "prompt_template": "Explain [topic] to me like I'm a complete beginner. Use simple words and one real-life example about [my world, e.g., making animated videos]. Then tell me which parts of your answer I should double-check, and why.",
+      "quiz": [
+        {
+          "question": "What does a large language model do when it answers you?",
+          "options": [
+            "A. Looks up the answer in a verified encyclopedia every time",
+            "B. Copies a full answer that a human wrote ahead of time",
+            "C. Reads your mind based on your account history",
+            "D. Predicts the next chunk of text (token) over and over"
+          ],
+          "answer": "D",
+          "explanation": "An LLM builds its answer one token at a time by predicting what most likely comes next. That's why it can sound fluent and still be wrong."
+        },
+        {
+          "question": "What is a 'token'?",
+          "options": [
+            "A. A small chunk of text, such as a word, part of a word, or punctuation",
+            "B. A paid credit you buy to unlock answers",
+            "C. A password the AI uses to log in",
+            "D. A full sentence"
+          ],
+          "answer": "A",
+          "explanation": "Models read and write text in tokens. A short common word may be one token. A long word may be split into several."
+        },
+        {
+          "question": "What is a 'hallucination'?",
+          "options": [
+            "A. When the app crashes",
+            "B. When the AI refuses to answer",
+            "C. A picture the AI draws",
+            "D. A confident answer that is false or made up"
+          ],
+          "answer": "D",
+          "explanation": "A hallucination is a plausible-sounding but false statement, like a fake statistic or a source that doesn't exist. Always verify facts that matter."
+        }
+      ],
+      "sources": [
+        {
+          "id": "openai-hallucinate",
+          "title": "OpenAI: Why language models hallucinate",
+          "url": "https://openai.com/index/why-language-models-hallucinate/"
+        },
+        {
+          "id": "openai-tokens",
+          "title": "OpenAI Help Center: Understanding and counting tokens",
+          "url": "https://help.openai.com/en/articles/4936856-understanding-and-counting-tokens"
+        },
+        {
+          "id": "openai-tokenizer",
+          "title": "OpenAI Tokenizer",
+          "url": "https://platform.openai.com/tokenizer"
+        }
+      ]
+    },
+    {
+      "id": "L02",
+      "order": 2,
+      "title": "Getting Set Up: Picking an App, Web Search, the Knowledge Cutoff, and Privacy",
+      "explanation": "Every major chatbot app (ChatGPT, Grok, Claude, Gemini) works the same basic way: you type a message (a prompt) and it replies. These apps work on everyday phones, including older ones. If you're on an iPhone 13 or any iPhone older than iPhone 15 Pro (a regular iPhone 15 also doesn't qualify), Apple Intelligence and Siri AI aren't available. Apple's support page says Apple Intelligence on iPhone requires an iPhone 15 Pro, iPhone 15 Pro Max, or iPhone 16 or later (plus newer models such as iPhone Air and iPhone Duo). Use the ChatGPT, Grok, Claude, or Gemini apps instead. Each new chat starts mostly fresh. Some apps have a memory feature, but don't count on it. Paste in the important details again. Each model also has a knowledge cutoff, which is the date its training text ends. It won't know newer news unless the app searches the web. When an app searches, it usually shows links to its sources. Those links are your best friend. Finally, privacy: don't paste passwords, your Social Security number, bank details, or anything you'd hate to see leaked. Check each app's settings for how your chats are stored or used.",
+      "example": "If you ask 'What changed in YouTube monetization this month?' with no web search, the AI may describe old rules. Turn on search (or ask it to search) and click the links it gives you to confirm.",
+      "trick": "New info? Make it search and show links. Private info? Leave it out.",
+      "prompt_template": "Search the web for the latest information on [topic] as of [today's date]. Give me a short summary in [5] bullet points. After each bullet, include the link to the source you used. If you can't find a reliable source for something, say so instead of guessing.",
+      "quiz": [
+        {
+          "question": "What is a model's 'knowledge cutoff'?",
+          "options": [
+            "A. The maximum length of an answer",
+            "B. The time of day the app shuts down",
+            "C. The date after which its training data has no information",
+            "D. The number of chats you can have"
+          ],
+          "answer": "C",
+          "explanation": "Training text stops at some date. For anything newer, the model needs a web search or you need to give it the information."
+        },
+        {
+          "question": "You need this week's news about an AI video tool. What's the best move?",
+          "options": [
+            "A. Trust whatever the model remembers",
+            "B. Ask the same question five times",
+            "C. Tell it you'll be upset if it's wrong",
+            "D. Ask it to search the web and give links, then open the links"
+          ],
+          "answer": "D",
+          "explanation": "Web search plus clickable sources lets you confirm the info yourself. Repeating a question or adding pressure doesn't give the model newer facts."
+        },
+        {
+          "question": "Which of these should you NOT paste into a chatbot?",
+          "options": [
+            "A. A draft caption for a TikTok",
+            "B. A list of video ideas",
+            "C. A public article you want summarized",
+            "D. Your bank account password"
+          ],
+          "answer": "D",
+          "explanation": "Never share passwords or sensitive personal or financial info. Check each app's data settings too."
+        }
+      ],
+      "sources": [
+        {
+          "id": "openai-search",
+          "title": "OpenAI Help Center: Searching the web with ChatGPT",
+          "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+        },
+        {
+          "id": "gemini-sources",
+          "title": "Gemini Apps Help: View related sources",
+          "url": "https://support.google.com/gemini/answer/14143489"
+        },
+        {
+          "id": "apple-intelligence",
+          "title": "Apple Support: Get started with the next generation of Apple Intelligence",
+          "url": "https://support.apple.com/en-us/121115"
+        }
+      ]
+    },
+    {
+      "id": "L03",
+      "order": 3,
+      "title": "Prompting Fundamentals: The 4-Part Prompt",
+      "explanation": "A prompt is just your instructions. The clearer they are, the better the result. All three big AI companies (OpenAI, Anthropic, and Google) say the same core thing in their official guides: be clear and specific, give context, and say what format you want. An easy way to remember it is four parts. ROLE: who the AI should act as. TASK: exactly what you want done. CONTEXT: who it's for, your goal, and key details. FORMAT: how the answer should look (bullets, a table, a word limit). Anthropic's guide suggests a good test: if a smart new coworker couldn't follow your prompt without asking questions, the AI will struggle too.",
+      "example": "Weak: 'Write a caption.' Strong: 'You are a social media copywriter. Write 3 Instagram captions for a new The Deep End character reveal: a laid-back otter in streetwear. Audience: fans aged 16 to 28. Keep each under 25 words, include one question to drive comments, and no more than 2 hashtags.'",
+      "trick": "R-T-C-F: Role, Task, Context, Format. If one is missing, the answer gets generic.",
+      "prompt_template": "You are a [role]. Help me [task]. Context: [who it's for, my goal, important details]. Give it to me as [format, e.g., 5 bullets / a table / under 100 words].",
+      "quiz": [
+        {
+          "question": "Which part of the 4-part prompt tells the AI how the answer should look?",
+          "options": [
+            "A. Role",
+            "B. Task",
+            "C. Format",
+            "D. Context"
+          ],
+          "answer": "C",
+          "explanation": "Format means bullets, a table, a word limit, and so on. Without it, the AI picks a format for you."
+        },
+        {
+          "question": "Which prompt is likely to get a better result?",
+          "options": [
+            "A. 'Give me ideas.'",
+            "B. 'You are a YouTube strategist. Give me 5 video ideas for my animated animal series aimed at 16 to 28 year olds, each as a one-line hook.'",
+            "C. 'IDEAS NOW!!!'",
+            "D. 'Be creative.'"
+          ],
+          "answer": "B",
+          "explanation": "The strong prompt includes role, task, context (audience, show type), and format. The vendor guides all recommend being clear and specific."
+        },
+        {
+          "question": "What is the 'new coworker test'?",
+          "options": [
+            "A. Asking a coworker to write your prompt",
+            "B. Testing the AI on work emails only",
+            "C. Checking if a smart person with no background could follow your prompt",
+            "D. Pretending the AI is your boss"
+          ],
+          "answer": "C",
+          "explanation": "Anthropic's guide suggests it: if someone with minimal context would be confused by your prompt, the model probably will be too."
+        }
+      ],
+      "sources": [
+        {
+          "id": "anthropic-best",
+          "title": "Anthropic (Claude) docs: Prompting best practices",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        },
+        {
+          "id": "openai-prompting",
+          "title": "OpenAI API docs: Prompt engineering",
+          "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+        },
+        {
+          "id": "google-strategies",
+          "title": "Google Gemini API docs: Prompt design strategies",
+          "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+        }
+      ]
+    },
+    {
+      "id": "L04",
+      "order": 4,
+      "title": "Roles: Telling the AI Who to Be",
+      "explanation": "Giving the AI a role ('You are a…') focuses its tone, word choice, and point of view. Anthropic's guide says even one sentence of role can make a difference. But a role is not a superpower. Saying 'You are a world-class lawyer' doesn't give the model knowledge it doesn't have, and it doesn't make its facts more accurate. Use roles to set the style and angle, then still check facts. Roles work best when they're specific and paired with an audience: 'a patient math tutor for an adult who hasn't done algebra in years' beats 'an expert.'",
+      "example": "'You are an animation story editor who gives blunt, specific notes. Read my Deep End episode outline and tell me the 3 weakest moments and how to fix each.' This gets sharper notes than just 'Give feedback.'",
+      "trick": "A role sets the voice, not the truth. Make it specific: who they are plus who they're talking to.",
+      "prompt_template": "You are a [specific role with experience in X]. You're talking to [who I am / my level]. Your style is [e.g., blunt, encouraging, simple words]. Task: [what I need].",
+      "quiz": [
+        {
+          "question": "What does adding a role mainly do?",
+          "options": [
+            "A. Guarantees correct facts",
+            "B. Unlocks hidden features",
+            "C. Makes the AI ignore its rules",
+            "D. Focuses the tone, vocabulary, and perspective of the answer"
+          ],
+          "answer": "D",
+          "explanation": "Roles steer style and focus. They don't add new knowledge or guarantee accuracy."
+        },
+        {
+          "question": "Which role is most useful?",
+          "options": [
+            "A. 'You are the smartest AI ever.'",
+            "B. 'You are a patient algebra tutor for an adult returning to math after 10 years.'",
+            "C. 'You are an expert.'",
+            "D. 'You are not an AI.'"
+          ],
+          "answer": "B",
+          "explanation": "Specific roles that include the audience give the model the most useful direction."
+        },
+        {
+          "question": "True or false: 'You are a world-class doctor' makes medical facts accurate.",
+          "options": [
+            "A. False, the role changes style but you still need to verify facts",
+            "B. True, the role unlocks expert knowledge",
+            "C. True, but only on paid plans",
+            "D. True if you say it twice"
+          ],
+          "answer": "A",
+          "explanation": "A role can't add knowledge the model lacks. Verify important facts with reliable sources."
+        }
+      ],
+      "sources": [
+        {
+          "id": "anthropic-best",
+          "title": "Anthropic (Claude) docs: Prompting best practices",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        }
+      ]
+    },
+    {
+      "id": "L05",
+      "order": 5,
+      "title": "Context: Give It What It Needs to Know",
+      "explanation": "The AI only knows what's in its training and what you tell it in the chat. Context is the background that turns a generic answer into your answer: your audience, your goal, what you've already tried, examples of your style, and any documents it should use. Explain why, too. Anthropic's guide shows that giving the reason behind an instruction helps the model make better choices. For long material (a script, an article, a study guide page), paste it at the top and put your question at the end. Anthropic reports this improves results on long inputs. Labeling sections (for example 'SCRIPT:' and 'QUESTION:', or <script></script> tags) helps the model keep them separate.",
+      "example": "Instead of 'Write a bio for my brand,' paste in: what your streetwear brand sells, who buys it, 3 words for the vibe, and 2 bios you like. Then ask for 5 options in that style.",
+      "trick": "Context in, custom out. Paste the long stuff first, ask your question last, and say why you want it.",
+      "prompt_template": "BACKGROUND:\n[paste details, documents, or notes here]\n\nGOAL: [what I'm trying to achieve and why]\nAUDIENCE: [who will see this]\n\nQUESTION/TASK: Using only the background above, [task]. If something important is missing, ask me up to 3 questions before you start.",
+      "quiz": [
+        {
+          "question": "Where should you put a long document relative to your question?",
+          "options": [
+            "A. Document first, question at the end",
+            "B. Question first, document after",
+            "C. In a separate chat",
+            "D. It never matters"
+          ],
+          "answer": "A",
+          "explanation": "Anthropic's guide recommends long material at the top and the query at the end, which improved quality in their tests."
+        },
+        {
+          "question": "Why explain WHY you want something?",
+          "options": [
+            "A. It doesn't matter",
+            "B. It makes the answer longer",
+            "C. It helps the model make smarter choices that fit your goal",
+            "D. It's required by law"
+          ],
+          "answer": "C",
+          "explanation": "Explaining the reason gives the model more to work with. Anthropic's example: saying text will be read aloud explains why to avoid ellipses."
+        },
+        {
+          "question": "What's a good way to keep pasted material separate from your instructions?",
+          "options": [
+            "A. Use clear labels or tags like 'SCRIPT:' or <script></script>",
+            "B. Write everything in one long paragraph",
+            "C. Use all caps",
+            "D. Use emojis"
+          ],
+          "answer": "A",
+          "explanation": "Labels and tags help the model tell instructions apart from content. Anthropic specifically recommends XML-style tags. Simple headings work in any app."
+        }
+      ],
+      "sources": [
+        {
+          "id": "anthropic-best",
+          "title": "Anthropic (Claude) docs: Prompting best practices",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        },
+        {
+          "id": "google-strategies",
+          "title": "Google Gemini API docs: Prompt design strategies",
+          "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+        }
+      ]
+    },
+    {
+      "id": "L06",
+      "order": 6,
+      "title": "Examples: Show, Don't Just Tell (Few-Shot Prompting)",
+      "explanation": "Sometimes it's easier to show the AI what you want than to describe it. Giving examples in your prompt is called few-shot prompting ('shot' just means example). Google's Gemini guide recommends including examples, and Anthropic says examples are one of the most reliable ways to control format, tone, and structure. It suggests 3 to 5 that are relevant and varied. Watch out: models copy examples closely. If all your examples start with a question, every output will too. Vary them on purpose, and keep their formatting consistent.",
+      "example": "Paste 3 of your best-performing hooks (for example: 'This otter has never paid rent. Here's why.') and ask for 10 new hooks in the same style for a new episode.",
+      "trick": "3 to 5 good examples beat 3 paragraphs of description. Vary them, because the AI will copy patterns.",
+      "prompt_template": "Here are examples of what I want:\n\nExample 1: [example]\nExample 2: [example]\nExample 3: [example]\n\nNow write [number] new ones for [topic] in the same style, length, and format. Don't reuse the same opening words as the examples.",
+      "quiz": [
+        {
+          "question": "What is 'few-shot prompting'?",
+          "options": [
+            "A. Including a few examples of the output you want",
+            "B. Asking very short questions",
+            "C. Using the AI only a few times a day",
+            "D. Taking screenshots"
+          ],
+          "answer": "A",
+          "explanation": "'Shot' means example. Few-shot means giving a few examples in the prompt."
+        },
+        {
+          "question": "Anthropic's guide recommends roughly how many examples for best results?",
+          "options": [
+            "A. 1",
+            "B. 50",
+            "C. None ever",
+            "D. 3 to 5"
+          ],
+          "answer": "D",
+          "explanation": "Anthropic suggests 3 to 5 relevant, diverse examples. Google notes that too many can make outputs overfit to the examples."
+        },
+        {
+          "question": "All your example captions end with '🔥🔥🔥'. What will likely happen?",
+          "options": [
+            "A. New captions will probably also end with 🔥🔥🔥",
+            "B. The AI ignores it",
+            "C. The AI will refuse",
+            "D. Nothing, since examples don't matter"
+          ],
+          "answer": "A",
+          "explanation": "Models pick up patterns in examples, including ones you didn't mean to teach. Vary examples to avoid unwanted habits."
+        }
+      ],
+      "sources": [
+        {
+          "id": "anthropic-best",
+          "title": "Anthropic (Claude) docs: Prompting best practices",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        },
+        {
+          "id": "google-strategies",
+          "title": "Google Gemini API docs: Prompt design strategies",
+          "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+        }
+      ]
+    },
+    {
+      "id": "L07",
+      "order": 7,
+      "title": "Constraints and Format: Set the Rules of the Answer",
+      "explanation": "Constraints are limits: length, tone, reading level, what to include, and what to skip. Google's guide lists constraints and response format as core parts of a prompt. Tips that hold up across apps: (1) Give numbers ('under 80 words', '5 bullets'). (2) Say what TO do, not just what not to do. 'Write in short, punchy sentences' works better than 'Don't be wordy.' Midjourney's docs even note that saying 'no cake' can still produce a cake. (3) Ask for a specific structure, like a table with named columns. Note: word counts are approximate, since models count in tokens, not words. Check and trim.",
+      "example": "'Write a YouTube description for this Deep End episode. Exactly 3 short paragraphs. Paragraph 1: a hook under 20 words. Paragraph 2: what happens, with no spoilers past minute 2. Paragraph 3: a call to subscribe and a link to [merch store]. Casual tone, 8th-grade reading level.'",
+      "trick": "Numbers plus positives: say how many and how long, and say what you want instead of what you don't.",
+      "prompt_template": "[Task]. Rules: length [e.g., under 100 words / 5 bullets]; tone [e.g., casual, confident]; reading level [e.g., 8th grade]; must include [X]; instead of [thing to avoid], do [what you want]. Format: [e.g., table with columns A, B, C].",
+      "quiz": [
+        {
+          "question": "Which constraint is most effective?",
+          "options": [
+            "A. 'Don't be long.'",
+            "B. 'Not too short, not too long.'",
+            "C. 'Keep it under 60 words, in 3 short sentences.'",
+            "D. 'Whatever length.'"
+          ],
+          "answer": "C",
+          "explanation": "Specific numbers give the model a clear target."
+        },
+        {
+          "question": "Why phrase rules positively ('do X') instead of only negatively ('don't do Y')?",
+          "options": [
+            "A. Mentioning the unwanted thing can pull it in, and a positive instruction gives a clear target",
+            "B. It's more polite",
+            "C. Negative rules are banned",
+            "D. There's no difference"
+          ],
+          "answer": "A",
+          "explanation": "Midjourney's docs give the example that 'no cake' can still add a cake. Telling the model what you DO want is clearer."
+        },
+        {
+          "question": "You asked for 50 words and got 58. Why?",
+          "options": [
+            "A. Models work in tokens, not words, so counts are approximate",
+            "B. The AI is broken",
+            "C. You need a paid plan",
+            "D. It's ignoring you on purpose"
+          ],
+          "answer": "A",
+          "explanation": "Length limits are approximate. Trim manually or ask it to shorten."
+        }
+      ],
+      "sources": [
+        {
+          "id": "google-strategies",
+          "title": "Google Gemini API docs: Prompt design strategies",
+          "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+        },
+        {
+          "id": "midjourney-basics",
+          "title": "Midjourney Docs: Prompt Basics",
+          "url": "https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics"
+        },
+        {
+          "id": "anthropic-best",
+          "title": "Anthropic (Claude) docs: Prompting best practices",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        }
+      ]
+    },
+    {
+      "id": "L08",
+      "order": 8,
+      "title": "Step-by-Step: Breaking Big Jobs into Small Steps",
+      "explanation": "Big, messy requests get messy answers. Two techniques help. (1) Ask for reasoning on hard problems. Asking the AI to work through a math or logic problem step by step before answering ('chain-of-thought') can help, especially on math. But many current models already have built-in 'thinking' or 'reasoning' modes, and a 2025 Wharton study found that adding 'think step by step' gave small or no gains on those models while making them slower. So this benefit depends on the model. Showing the steps is still useful for you, because you can spot where it went wrong. (2) Chain prompts. Split a big job into steps (outline, then draft, then edit) and check each step before moving on. Google and Anthropic both describe this.",
+      "example": "Don't ask 'Plan my whole channel launch.' Ask: Step 1, 'list my content pillars.' Approve. Step 2, 'make a 4-week posting calendar from these pillars.' Approve. Step 3, 'write hooks for week 1.'",
+      "trick": "One big ask leads to one big mess. Small steps, with a check after each.",
+      "prompt_template": "Let's do this in steps. Don't move to the next step until I say 'next.'\nStep 1: [first part]\nStep 2: [second part]\nStep 3: [third part]\nStart with Step 1 only. For any math or logic, show your work so I can check it.",
+      "quiz": [
+        {
+          "question": "What is 'prompt chaining'?",
+          "options": [
+            "A. Linking your AI accounts together",
+            "B. Splitting a big task into steps, where each step's output feeds the next",
+            "C. Repeating the same prompt",
+            "D. Writing very long prompts"
+          ],
+          "answer": "B",
+          "explanation": "Google and Anthropic both describe chaining: break a complex job into sequential prompts and check each result."
+        },
+        {
+          "question": "Does 'think step by step' always improve answers?",
+          "options": [
+            "A. Yes, on every model",
+            "B. It always makes answers worse",
+            "C. No. It can help on math and logic, but on models with built-in reasoning the gain is often small, and it adds time",
+            "D. Only on Tuesdays"
+          ],
+          "answer": "C",
+          "explanation": "The benefit depends on the model. Research (Wharton 2025) found diminishing value on reasoning models. It's still useful for seeing the work."
+        },
+        {
+          "question": "Why ask the AI to show its work on a practice math problem?",
+          "options": [
+            "A. To make the answer longer",
+            "B. So you can spot exactly where an error happened and learn the method",
+            "C. Because it's required",
+            "D. It hides mistakes"
+          ],
+          "answer": "B",
+          "explanation": "Visible steps let you check the logic. Models do make arithmetic mistakes."
+        }
+      ],
+      "sources": [
+        {
+          "id": "wharton-cot",
+          "title": "Wharton Generative AI Labs: Prompting Science Report 2, The Decreasing Value of Chain of Thought in Prompting (2025)",
+          "url": "https://gail.wharton.upenn.edu/research-and-insights/tech-report-chain-of-thought/"
+        },
+        {
+          "id": "google-strategies",
+          "title": "Google Gemini API docs: Prompt design strategies",
+          "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+        },
+        {
+          "id": "anthropic-best",
+          "title": "Anthropic (Claude) docs: Prompting best practices",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        }
+      ]
+    },
+    {
+      "id": "L09",
+      "order": 9,
+      "title": "Iteration: The First Answer Is a Rough Draft",
+      "explanation": "Pros rarely take the first answer. Iteration means giving feedback and asking for a better version, like working with a designer. Be specific about what to change: 'Make the hook more surprising, cut the second paragraph, and keep the ending.' If a chat goes off track or gets cluttered, start a fresh chat with a cleaner, improved prompt. That's often faster than arguing. OpenAI's prompting docs also recommend testing and refining prompts over time, because results vary between models. When you find a prompt that works, save it (that's what the Prompt Library is for).",
+      "example": "First draft of a merch drop announcement feels corporate. Reply: 'Too stiff. Rewrite like a friend texting the group chat. Keep the drop date and price exactly the same. Give me 3 versions: hype, funny, and minimal.'",
+      "trick": "Edit, don't restart, unless the chat is a mess. Then restart with a better prompt.",
+      "prompt_template": "That's a good start. Keep [what worked]. Change [specific thing] to [what I want instead]. Remove [thing]. Give me [number] new versions that are [direction, e.g., shorter / funnier / more confident].",
+      "quiz": [
+        {
+          "question": "What's the best feedback to give after a so-so answer?",
+          "options": [
+            "A. 'Better.'",
+            "B. 'Wrong, try again.'",
+            "C. Nothing, just accept it",
+            "D. 'Keep the ending, make the hook more surprising, and cut it to 50 words.'"
+          ],
+          "answer": "D",
+          "explanation": "Specific feedback on what to keep, what to change, and how gets better revisions."
+        },
+        {
+          "question": "When is starting a new chat a good idea?",
+          "options": [
+            "A. Never",
+            "B. When the conversation is long, confused, or off track, and you can write a cleaner prompt",
+            "C. After every message",
+            "D. Only when the app crashes"
+          ],
+          "answer": "B",
+          "explanation": "A fresh chat with an improved prompt clears out confusing earlier instructions."
+        },
+        {
+          "question": "Why save prompts that work?",
+          "options": [
+            "A. The AI forgets how to answer otherwise",
+            "B. It's required to use the app",
+            "C. Saved prompts run faster",
+            "D. You can reuse and improve them, which saves time and gives consistent results"
+          ],
+          "answer": "D",
+          "explanation": "A personal prompt library is one of the biggest time-savers. Test them again when models change."
+        }
+      ],
+      "sources": [
+        {
+          "id": "openai-prompting",
+          "title": "OpenAI API docs: Prompt engineering",
+          "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+        }
+      ]
+    },
+    {
+      "id": "L10",
+      "order": 10,
+      "title": "Critique and Self-Review Loops",
+      "explanation": "You can ask the AI to review its own work, and it often catches problems. Anthropic's guide describes a self-correction pattern: draft, then review against criteria, then improve. It also suggests ending prompts with 'Before you finish, check your answer against [criteria].' This works best when you give clear criteria (a checklist). Two cautions. First, self-review can't catch facts the model doesn't know, so it is not fact-checking. Second, the benefit depends on the model. Anthropic notes some newer models already check themselves, and extra check instructions can just add length. You're still the final reviewer.",
+      "example": "After the AI writes a 30-second Deep End script: 'Now act as a tough reviewer. Score this script 1 to 10 on: hook in first 2 seconds, clear character goal, one laugh, and a strong ending. List the weakest point, then rewrite the script to fix it.'",
+      "trick": "Draft, then critique against a checklist, then revise. But a self-check is not a fact-check.",
+      "prompt_template": "Review your answer above against this checklist: [criterion 1], [criterion 2], [criterion 3]. For each, give a score from 1 to 10 and one specific problem. Then write an improved version that fixes the biggest problems. List any facts in it that I should verify myself.",
+      "quiz": [
+        {
+          "question": "What makes a self-review prompt work best?",
+          "options": [
+            "A. Asking 'Are you sure?'",
+            "B. Threatening the AI",
+            "C. Giving clear criteria or a checklist to review against",
+            "D. Asking it to be perfect"
+          ],
+          "answer": "C",
+          "explanation": "Concrete criteria give the review something to measure. 'Are you sure?' alone often just produces a confident yes or a random change."
+        },
+        {
+          "question": "Can self-review replace checking facts with real sources?",
+          "options": [
+            "A. Yes, always",
+            "B. Yes, if you ask three times",
+            "C. Only for numbers",
+            "D. No. It can't catch facts the model doesn't know, so verify with sources"
+          ],
+          "answer": "D",
+          "explanation": "Self-review improves structure and catches some errors, but it's not a fact-check."
+        },
+        {
+          "question": "What is the self-correction loop described in Anthropic's guide?",
+          "options": [
+            "A. Delete and retry",
+            "B. Ask a different AI to write it",
+            "C. Draft, then review against criteria, then refine",
+            "D. Use more emojis"
+          ],
+          "answer": "C",
+          "explanation": "Anthropic describes generate, review, and refine as a common chaining pattern."
+        }
+      ],
+      "sources": [
+        {
+          "id": "anthropic-best",
+          "title": "Anthropic (Claude) docs: Prompting best practices",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        }
+      ]
+    },
+    {
+      "id": "L11",
+      "order": 11,
+      "title": "AI for Research: Citations and Checking Sources",
+      "explanation": "AI is great for getting oriented fast, but research needs proof. Use web search or 'deep research' modes. ChatGPT, Gemini, and others offer them, and they show links to sources. Then actually open the links. Check three things: (1) Does the source exist and say what the AI claims? (2) Is it a reliable source (official site, government, the company itself, or a reputable outlet)? (3) Is it current? AI can misquote real sources or cite pages that don't support the claim. For anything important (money, legal, health, or a test requirement), go to the official source directly. Example: the requirements for Rickey's apprenticeship come from the Northern Nevada JATC's own website, not a chatbot.",
+      "example": "Researching 'Do I need to label AI-made videos on YouTube?' Ask with web search on, then open YouTube's official Help page it links to and read the exact rule yourself. (YouTube requires disclosure for realistic altered or synthetic content. Clearly animated or unrealistic content generally doesn't need it, but read the current page.)",
+      "trick": "No link, no trust. Open the link, find the sentence, and check the date.",
+      "prompt_template": "Research [question] using web search. Rules: use official or primary sources first ([e.g., the company's own site, government sites]). For every claim, give the link and quote the exact sentence that supports it. Note the publish or update date of each source. Clearly separate 'confirmed by a source' from 'my best guess.' If sources disagree, show both.",
+      "quiz": [
+        {
+          "question": "The AI gives a statistic with a link. What should you do?",
+          "options": [
+            "A. Open the link and confirm the page actually says that, and check the date",
+            "B. Trust it, since there's a link",
+            "C. Ignore all statistics",
+            "D. Ask the AI if it's sure"
+          ],
+          "answer": "A",
+          "explanation": "AI can attach links that don't support the claim. Find the actual sentence in the source."
+        },
+        {
+          "question": "Which is the most reliable source for apprenticeship test requirements?",
+          "options": [
+            "A. A chatbot's memory",
+            "B. A random forum post",
+            "C. A TikTok comment",
+            "D. The training center's (JATC's) official website or staff"
+          ],
+          "answer": "D",
+          "explanation": "Primary, official sources beat secondhand ones. For Local 401 that's the Northern Nevada Electrical Training Center."
+        },
+        {
+          "question": "Why ask the AI to separate 'confirmed' from 'best guess'?",
+          "options": [
+            "A. To make the answer longer",
+            "B. So you know which parts are backed by sources and which need checking",
+            "C. It's a secret trick that unlocks accuracy",
+            "D. To confuse it"
+          ],
+          "answer": "B",
+          "explanation": "It makes uncertainty visible so you know where to focus your checking. You still verify."
+        }
+      ],
+      "sources": [
+        {
+          "id": "openai-search",
+          "title": "OpenAI Help Center: Searching the web with ChatGPT",
+          "url": "https://help.openai.com/en/articles/9237897-searching-the-web-with-chatgpt"
+        },
+        {
+          "id": "openai-deepresearch",
+          "title": "OpenAI Help Center: Deep research in ChatGPT",
+          "url": "https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt"
+        },
+        {
+          "id": "gemini-deepresearch",
+          "title": "Gemini Apps Help: Use Deep Research",
+          "url": "https://support.google.com/gemini/answer/15719111"
+        },
+        {
+          "id": "youtube-ai-disclosure",
+          "title": "YouTube Help: Disclosing use of altered or synthetic content / YouTube Blog",
+          "url": "https://support.google.com/youtube/answer/14328491"
+        },
+        {
+          "id": "nnetc-faq",
+          "title": "Northern Nevada Electrical Training Center (IBEW Local 401 / NECA JATC): Getting Started (FAQs)",
+          "url": "https://www.northernnevadaelectricians.com/getting-started-faqs/"
+        }
+      ]
+    },
+    {
+      "id": "L12",
+      "order": 12,
+      "title": "Writing with AI (and Keeping Your Own Voice)",
+      "explanation": "AI can draft captions, scripts, emails, product descriptions, and bios in seconds. The danger is sounding like everyone else. To keep your voice: (1) paste 2 or 3 samples of your real writing and ask it to match the style (few-shot); (2) describe your voice in 3 words; (3) ask for options, not one answer; (4) edit the final version yourself so it sounds like you. Use AI for the blank page and the polish, and keep the ideas and personality yours. Always read before you post. AI can slip in wrong facts or awkward phrases.",
+      "example": "'Here are 3 captions I wrote that did well: [paste]. My voice: funny, a little sarcastic, never corporate. Write 5 captions in my voice for our new hoodie drop with the otter character. Under 20 words each.'",
+      "trick": "Feed it your voice, then edit with your own hands.",
+      "prompt_template": "Here are samples of my writing:\n[sample 1]\n[sample 2]\n[sample 3]\nMy voice in 3 words: [word, word, word].\nWrite [number] options for [what you need] in this same voice. Audience: [who]. Length: [limit]. Avoid generic phrases like [e.g., 'elevate your style', 'game-changer'].",
+      "quiz": [
+        {
+          "question": "Best way to make AI writing sound like you?",
+          "options": [
+            "A. Ask it to 'sound human'",
+            "B. Use more exclamation points",
+            "C. Give it samples of your real writing and describe your voice",
+            "D. Write in all caps"
+          ],
+          "answer": "C",
+          "explanation": "Real examples (few-shot) are the most reliable way to steer tone and style."
+        },
+        {
+          "question": "Why ask for several options instead of one?",
+          "options": [
+            "A. It costs less",
+            "B. You can pick the best and mix parts, so you aren't stuck with average",
+            "C. The first one is always wrong",
+            "D. It confuses the AI"
+          ],
+          "answer": "B",
+          "explanation": "Options give you choice and let you combine the strongest pieces."
+        },
+        {
+          "question": "What should you always do before posting AI-written text?",
+          "options": [
+            "A. Read and edit it yourself, checking facts and voice",
+            "B. Nothing",
+            "C. Translate it",
+            "D. Add hashtags only"
+          ],
+          "answer": "A",
+          "explanation": "You're responsible for what you post. Read it, fix it, and make it yours."
+        }
+      ],
+      "sources": [
+        {
+          "id": "anthropic-best",
+          "title": "Anthropic (Claude) docs: Prompting best practices",
+          "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+        },
+        {
+          "id": "google-strategies",
+          "title": "Google Gemini API docs: Prompt design strategies",
+          "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+        }
+      ]
+    },
+    {
+      "id": "L13",
+      "order": 13,
+      "title": "Image Generation: Characters, Thumbnails, and Merch Mockups",
+      "explanation": "Image tools turn words into pictures. Current options include ChatGPT's built-in image generation (OpenAI's GPT-Image models), Google Gemini's image tools, Grok Imagine, and Midjourney (its docs list V8.x models as of late 2026, with V9 in testing). The official guides agree on the basics: describe the subject, the style or medium, the setting, lighting, color, mood, and framing. Midjourney's docs say short, clear phrases often work best and to describe what you want, not what you don't. OpenAI's guide says that for edits, you should say what must change and what must stay the same, and change one thing at a time. For a consistent character like The Deep End cast, reuse the same description word-for-word, and use the tool's reference-image or edit features. Rules: only upload images you have rights to, and know that purely AI-generated images may not be protected by copyright in the U.S. without enough human creative input (U.S. Copyright Office, 2025).",
+      "example": "'Stylized 3D animated otter character, soft felt-like fur texture, oversized cream hoodie, chunky sneakers, confident grin, standing on a rooftop at golden hour, warm orange and teal colors, full-body shot, clean background for a thumbnail.' Then edit: 'Keep the otter exactly the same. Change only the hoodie color to black.'",
+      "trick": "Subject, style, setting, light, mood, and framing. Edit one change at a time, and say what stays the same.",
+      "prompt_template": "[Subject with key details], [style/medium, e.g., stylized 3D animation with textured fur], [setting], [lighting], [color palette], [mood], [framing, e.g., close-up / full-body], [aspect ratio, e.g., 9:16 vertical].\n\nFor edits: Keep [everything that must stay the same]. Change only [one thing] to [new version].",
+      "quiz": [
+        {
+          "question": "Which items do official image-prompting guides suggest describing?",
+          "options": [
+            "A. Only the subject",
+            "B. Just a hashtag",
+            "C. Your follower count",
+            "D. Subject, style/medium, setting, lighting, color, mood, and framing"
+          ],
+          "answer": "D",
+          "explanation": "Midjourney's Prompt Basics lists these. OpenAI's guide similarly says to describe subject, composition, style, and constraints."
+        },
+        {
+          "question": "You want to change only the hoodie color. What's the best edit prompt?",
+          "options": [
+            "A. 'Make it better'",
+            "B. 'Keep the character exactly the same. Change only the hoodie to black.'",
+            "C. Write a whole new prompt from scratch",
+            "D. 'No orange hoodie'"
+          ],
+          "answer": "B",
+          "explanation": "OpenAI's guide says to state what changes and what stays the same, one thing at a time."
+        },
+        {
+          "question": "In the U.S., is a purely AI-generated image automatically protected by copyright?",
+          "options": [
+            "A. Yes, always",
+            "B. Yes, if you paid for the app",
+            "C. Not necessarily. The Copyright Office says protection depends on sufficient human creative contribution",
+            "D. Only if it has a watermark"
+          ],
+          "answer": "C",
+          "explanation": "The U.S. Copyright Office's 2025 report says copyright requires human authorship. Prompts alone generally aren't enough. Your own drawings, edits, and arrangement can be protected."
+        }
+      ],
+      "sources": [
+        {
+          "id": "openai-image-prompting",
+          "title": "OpenAI API docs: Image prompting (GPT-Image-2.6 guide)",
+          "url": "https://developers.openai.com/api/docs/guides/image-prompting"
+        },
+        {
+          "id": "midjourney-basics",
+          "title": "Midjourney Docs: Prompt Basics",
+          "url": "https://docs.midjourney.com/hc/en-us/articles/32023408776205-Prompt-Basics"
+        },
+        {
+          "id": "midjourney-version",
+          "title": "Midjourney Docs: Version / Parameter List (V8.x referenced); midjourney.com/updates (V9 rating party, Dec 4, 2026)",
+          "url": "https://docs.midjourney.com/hc/en-us/articles/32199405667853-Version"
+        },
+        {
+          "id": "grok-imagine",
+          "title": "xAI docs: Grok Imagine image and video",
+          "url": "https://docs.x.ai/developers/model-capabilities/imagine"
+        },
+        {
+          "id": "usco-part2",
+          "title": "U.S. Copyright Office: Copyright and Artificial Intelligence, Part 2: Copyrightability (Jan 29, 2025)",
+          "url": "https://www.copyright.gov/ai/Copyright-and-Artificial-Intelligence-Part-2-Copyrightability-Report.pdf"
+        }
+      ]
+    },
+    {
+      "id": "L14",
+      "order": 14,
+      "title": "Video Generation: Clips, Motion, and Camera",
+      "explanation": "AI video tools make short clips from text, images, or other video. As of December 2026, options include Google's Gemini Omni (it replaced Veo in the Gemini app; Flow also offers Veo 3.1 Lite), Runway (Gen-4.5), and Grok Imagine. Note that OpenAI discontinued the Sora app in April 2026. Tools change fast, so check what's current. Runway's official guide says a good video prompt needs two things: visual description (what we see) and motion description (what moves and how, including the camera). It suggests: '[Camera] shot of [subject] [action] in [environment]. [Extra details].' Clips are short (often seconds to around 15 seconds), so plan scenes as separate shots. To keep a character consistent, start from an approved image of the character (image-to-video) instead of only text.",
+      "example": "'Low-angle tracking shot of a stylized textured otter in a black hoodie skateboarding down a neon-lit Reno street at night. His hoodie strings flap in the wind and the camera follows smoothly. Playful, cinematic, vertical 9:16.' Start from your approved otter image for consistency.",
+      "trick": "Say what you see, then say what moves, including the camera.",
+      "prompt_template": "[Camera shot/angle, e.g., slow push-in / tracking shot / close-up] of [subject with key look details] [action/motion] in [environment]. [Lighting], [mood/style], [camera movement detail]. Length: [seconds]. Aspect ratio: [9:16 / 16:9]. (Optional: start from my reference image of [character].)",
+      "quiz": [
+        {
+          "question": "According to Runway's guide, what two elements should a text-to-video prompt contain?",
+          "options": [
+            "A. Hashtags and emojis",
+            "B. Price and length",
+            "C. Visual descriptions and motion descriptions",
+            "D. Music and lyrics"
+          ],
+          "answer": "C",
+          "explanation": "Runway says effective prompts describe what appears in the frame and how it moves."
+        },
+        {
+          "question": "Best way to keep your character looking the same across clips?",
+          "options": [
+            "A. Describe it differently each time",
+            "B. Use a longer prompt",
+            "C. Start from an approved image of the character (image-to-video) and reuse the same description",
+            "D. Ask for 'the same guy'"
+          ],
+          "answer": "C",
+          "explanation": "A reference image anchors the look much better than text alone."
+        },
+        {
+          "question": "Which statement about AI video tools in December 2026 is accurate?",
+          "options": [
+            "A. The Sora app is OpenAI's main video app",
+            "B. AI video tools make full 30-minute episodes in one click",
+            "C. OpenAI discontinued the Sora app in April 2026, and Gemini Omni replaced Veo in the Gemini app",
+            "D. No AI video tools exist"
+          ],
+          "answer": "C",
+          "explanation": "Per OpenAI's help center and Google's Gemini help pages. Tools change fast, so check current names before you rely on them."
+        }
+      ],
+      "sources": [
+        {
+          "id": "runway-t2v",
+          "title": "Runway Help: Text to Video Prompting Guide",
+          "url": "https://help.runwayml.com/hc/en-us/articles/47313737321107-Text-to-Video-Prompting-Guide"
+        },
+        {
+          "id": "runway-gen45",
+          "title": "Runway Help: Creating with Gen-4.5",
+          "url": "https://help.runwayml.com/hc/en-us/articles/46974685288467-Creating-with-Gen-4-5"
+        },
+        {
+          "id": "gemini-video",
+          "title": "Gemini Apps Help: Generate videos with Gemini Apps (Gemini Omni 1.2 Flash)",
+          "url": "https://support.google.com/gemini/answer/16126339"
+        },
+        {
+          "id": "flow-models",
+          "title": "Google Flow Help: Flow models and supported features",
+          "url": "https://support.google.com/flow/answer/16352836"
+        },
+        {
+          "id": "sora-discontinued",
+          "title": "OpenAI Help Center: What to know about the Sora discontinuation",
+          "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+        },
+        {
+          "id": "grok-imagine",
+          "title": "xAI docs: Grok Imagine image and video",
+          "url": "https://docs.x.ai/developers/model-capabilities/imagine"
+        }
+      ]
+    },
+    {
+      "id": "L15",
+      "order": 15,
+      "title": "Voice and Music Generation",
+      "explanation": "Voice tools like ElevenLabs can turn text into lifelike speech (text-to-speech), change one voice into another, remove background noise, and clone a voice. Music tools like Suno (v6 models launched in September 2026, trained on licensed music) and ElevenLabs' Eleven Music make songs from a text description. In Suno's Custom mode you can enter your own lyrics plus a style description. Many creators label song parts with tags like [Verse] and [Chorus] in the lyrics box. That's a widely used community practice, so results vary. Big rules: only clone your own voice or a voice you have explicit permission to use (ElevenLabs' policy prohibits cloning a living person's voice without consent), and check each tool's plan terms before you use songs commercially.",
+      "example": "Make a 20-second theme for The Deep End: 'Laid-back lo-fi hip hop, warm bass, vinyl crackle, playful whistling melody, 85 BPM, instrumental.' Then voice a character line with ElevenLabs using a voice you designed or have permission to use.",
+      "trick": "Your voice or a voice you have permission for. Check the license before you sell anything.",
+      "prompt_template": "Music: Style: [genre], [mood], [instruments], [tempo/BPM], [vocals: male/female/none]. Length: [about X seconds]. Purpose: [intro theme / background for a video].\nLyrics (optional):\n[Verse]\n[your lines]\n[Chorus]\n[your lines]\n\nVoice: Read this line as [character], [emotion], [pace]: \"[line]\"",
+      "quiz": [
+        {
+          "question": "When is it okay to clone someone's voice?",
+          "options": [
+            "A. Anytime it's for fun",
+            "B. If they're famous",
+            "C. If you change the pitch",
+            "D. When it's your own voice, or you have their explicit permission"
+          ],
+          "answer": "D",
+          "explanation": "ElevenLabs' Prohibited Use Policy bans cloning a living person's voice without explicit, informed consent."
+        },
+        {
+          "question": "Where do you enter your own lyrics in Suno?",
+          "options": [
+            "A. You can't use your own lyrics",
+            "B. In your profile bio",
+            "C. In Custom mode, which has a lyrics field",
+            "D. Only by emailing support"
+          ],
+          "answer": "C",
+          "explanation": "Suno's help center says Custom mode lets you enter your own lyrics. You keep the rights to original lyrics you enter."
+        },
+        {
+          "question": "Before using an AI-generated song in a monetized video, you should...",
+          "options": [
+            "A. Do nothing",
+            "B. Change one note",
+            "C. Check that tool's terms and your plan's commercial-use rights",
+            "D. Credit 'AI'"
+          ],
+          "answer": "C",
+          "explanation": "Commercial rights depend on the tool and your plan. Read the current terms."
+        }
+      ],
+      "sources": [
+        {
+          "id": "elevenlabs-tts",
+          "title": "ElevenLabs docs: Text to Speech / Core capabilities",
+          "url": "https://elevenlabs.io/docs/overview/capabilities/text-to-speech"
+        },
+        {
+          "id": "elevenlabs-music",
+          "title": "ElevenLabs docs: Eleven Music",
+          "url": "https://elevenlabs.io/docs/overview/capabilities/music"
+        },
+        {
+          "id": "elevenlabs-policy",
+          "title": "ElevenLabs Prohibited Use Policy (updated Oct 9, 2026)",
+          "url": "https://elevenlabs.io/use-policy"
+        },
+        {
+          "id": "suno-v6",
+          "title": "Suno Release Notes: Introducing v6 (Sep 9, 2026)",
+          "url": "https://suno.com/release-notes"
+        },
+        {
+          "id": "suno-lyrics",
+          "title": "Suno Help: Can I use my own lyrics?",
+          "url": "https://help.suno.com/en/articles/2415873"
+        }
+      ]
+    },
+    {
+      "id": "L16",
+      "order": 16,
+      "title": "AI for Business: Plans, Pricing, Pitches, and Money",
+      "explanation": "AI can act like a business assistant that never sleeps. It can draft a business plan, compare pricing options for a hoodie, write a sponsorship pitch email, make a launch checklist, or summarize a contract into plain English (but have a real professional review anything legal or financial). The key is giving real numbers: your costs, your prices, your audience size. Then ask it to show its math so you can check it. AI is good at structure and first drafts. It's weak at knowing your local market or current platform rules unless it searches. Verify platform money rules from the source. For the YouTube Partner Program, YouTube Help says that until January 31, 2027, full eligibility is 1,000 subscribers plus 4,000 qualified watch hours in the last 12 months, or 1,000 subscribers plus 10 million qualified Shorts views in the last 90 days. Starting February 1, 2027, new applicants need 1,000 subscribers plus 8,000 qualified watch hours in the last 365 days, or 20 million qualified Shorts views in the last 90 days. Creators already in the program are not affected by the new entry thresholds. Recheck the official pages, because these rules change.",
+      "example": "'My hoodie costs $22 to make, plus $6 shipping. I'm thinking $55 or $65. Show me the profit per hoodie at each price and how many I'd need to sell to make $2,000 profit. Show the math in a table.'",
+      "trick": "Real numbers in, math shown, and a pro checks anything legal or financial.",
+      "prompt_template": "You are a small-business advisor for a creator-run brand. My situation: [what I sell, costs, prices, audience size, goal]. Help me [task: pricing / plan / pitch / checklist]. Show any math step by step in a table. List your assumptions clearly, and tell me what I should verify with a professional or an official source.",
+      "quiz": [
+        {
+          "question": "Why give the AI your real costs and numbers?",
+          "options": [
+            "A. So the advice and math fit your actual situation instead of generic guesses",
+            "B. It doesn't matter",
+            "C. To unlock premium mode",
+            "D. So it can share them"
+          ],
+          "answer": "A",
+          "explanation": "Without real context, the model fills gaps with average assumptions (Lesson 1)."
+        },
+        {
+          "question": "What should you do with an AI summary of a sponsorship contract?",
+          "options": [
+            "A. Sign immediately",
+            "B. Post it publicly",
+            "C. Ignore the contract",
+            "D. Use it to understand the contract, but have a qualified professional review important legal terms"
+          ],
+          "answer": "D",
+          "explanation": "AI summaries help you understand, but they can miss or misread terms. Get legal advice for anything important."
+        },
+        {
+          "question": "According to YouTube Help, which statement about full YouTube Partner Program entry is correct?",
+          "options": [
+            "A. Until January 31, 2027, one path is 1,000 subscribers plus 4,000 qualified watch hours in the last 12 months; starting February 1, 2027, new applicants need 1,000 subscribers plus 8,000 qualified watch hours in the last 365 days, or 20 million qualified Shorts views in the last 90 days",
+            "B. 100 subscribers and 1 video is enough to join",
+            "C. You only need to post 10 videos",
+            "D. Any channel automatically qualifies"
+          ],
+          "answer": "A",
+          "explanation": "YouTube Help (answer 72851) lists the current paths, through January 31, 2027, as 1,000 subscribers plus 4,000 qualified watch hours in the last 12 months, or 1,000 subscribers plus 10 million qualified Shorts views in the last 90 days. A separate Help page (answer 12843009) says that starting February 1, 2027, new creators need 1,000 subscribers plus 8,000 qualified watch hours in the last 365 days, or 20 million qualified Shorts views in the last 90 days. Creators already in the program keep their status."
+        }
+      ],
+      "sources": [
+        {
+          "id": "youtube-ypp",
+          "title": "YouTube Help: YouTube Partner Program overview & eligibility",
+          "url": "https://support.google.com/youtube/answer/72851"
+        },
+        {
+          "id": "youtube-ypp-changes",
+          "title": "YouTube Help: Changes to the YouTube Partner Program",
+          "url": "https://support.google.com/youtube/answer/12843009"
+        }
+      ]
+    },
+    {
+      "id": "L17",
+      "order": 17,
+      "title": "Content Strategy: Hooks, Posting Plans, and Reading Your Numbers",
+      "explanation": "No prompt can guarantee a viral video. Anyone who promises that is selling something. What AI can do is speed up the work that improves your odds: brainstorming many hooks, planning a consistent posting schedule, repurposing one video into several formats, and helping you read your analytics. The strongest move is feeding it your own data. Export or copy your top and bottom videos' stats (views, watch time, retention, shares) and ask what patterns it sees, then test one change at a time. Follow platform rules. YouTube requires you to disclose realistic AI-altered or synthetic content (clearly animated content generally doesn't need it), and TikTok requires labels on AI content that shows realistic scenes or people.",
+      "example": "Paste stats for your last 10 Deep End shorts and ask: 'Which hooks, lengths, and topics correlate with higher retention? Suggest 3 experiments for next week. Change one variable per experiment.'",
+      "trick": "Your data beats generic advice. Test one change at a time.",
+      "prompt_template": "You are a short-form content strategist. Here's my data for my last [number] posts on [platform]: [paste title/hook, length, views, avg watch time or retention, shares, comments]. 1) What patterns do you see? Point to specific posts. 2) Suggest [3] experiments for next week, each changing only one variable. 3) Tell me what metric to watch for each. Don't promise results. Point out where my data is too small to be sure.",
+      "quiz": [
+        {
+          "question": "Can a prompt guarantee a viral video?",
+          "options": [
+            "A. No. AI can improve your process and odds, but no prompt guarantees results",
+            "B. Yes, with the right secret words",
+            "C. Yes, on paid plans",
+            "D. Only on TikTok"
+          ],
+          "answer": "A",
+          "explanation": "Performance depends on the content, the audience, and the platform. Be wary of anyone promising guaranteed virality."
+        },
+        {
+          "question": "What's the most useful thing to give AI for strategy advice?",
+          "options": [
+            "A. Your password",
+            "B. A celebrity's name",
+            "C. Nothing",
+            "D. Your own performance data (views, retention, shares)"
+          ],
+          "answer": "D",
+          "explanation": "Your real numbers let it find patterns specific to your audience."
+        },
+        {
+          "question": "Why change only one variable per experiment?",
+          "options": [
+            "A. It's faster",
+            "B. So you can tell what actually caused the change in results",
+            "C. Platforms require it",
+            "D. AI can't handle more"
+          ],
+          "answer": "B",
+          "explanation": "If you change hook, length, and topic at once, you can't tell which one mattered."
+        }
+      ],
+      "sources": [
+        {
+          "id": "youtube-ai-disclosure",
+          "title": "YouTube Help: Disclosing use of altered or synthetic content / YouTube Blog",
+          "url": "https://support.google.com/youtube/answer/14328491"
+        },
+        {
+          "id": "tiktok-aigc",
+          "title": "TikTok: Supporting responsible, transparent AI-generated content",
+          "url": "https://www.tiktok.com/safety/en/policies-and-engagement/supporting-responsible-transparent-ai-generated-content"
+        }
+      ]
+    },
+    {
+      "id": "L18",
+      "order": 18,
+      "title": "Studying with AI: Prep for the IBEW Local 401 Aptitude Test",
+      "explanation": "AI makes a great study buddy if you use it right. The Northern Nevada Electrical Training Center (the JATC for IBEW Local 401) says its Aptitude Test is in person, proctored, and about 2.5 hours, with five timed sections: Basic Math, Numerical Reasoning, Reading Comprehension, Paper Folding, and Mechanical Reasoning. It points applicants to a study guide sold by GAN (ganhumanresources.com). So start with the official GAN guide, then use AI to (1) explain concepts simply, (2) make unlimited practice problems in the style of each section, (3) quiz you and explain mistakes, and (4) build a study schedule. Important: AI-made questions are practice, not real test questions. AI can make math mistakes in answer keys, so verify. Text chatbots are weak at visual puzzles like paper folding, so practice those with real paper and the official guide. Confirm all test details with the JATC (775-358-4301 / apply@401jatc.org).",
+      "example": "'Quiz me with 10 basic-math practice problems (fractions, decimals, percents), no calculator. Give them one at a time, wait for my answer, then explain any mistake step by step.'",
+      "trick": "Official guide first, AI for unlimited practice. Make it show its work, and check its answer key.",
+      "prompt_template": "You are a patient tutor helping me prepare for an electrical apprenticeship aptitude test. The section is [Basic Math / Numerical Reasoning / Reading Comprehension / Mechanical Reasoning]. My level: [describe]. Give me [10] practice questions in the style of that section, ONE at a time. Wait for my answer. Then tell me if I'm right and explain step by step. These are practice questions, not real test questions. Double-check each answer key before showing it. At the end, list my weak spots.",
+      "quiz": [
+        {
+          "question": "According to the Northern Nevada Electrical Training Center, which sections are on its Aptitude Test?",
+          "options": [
+            "A. Algebra and Electrical Code only",
+            "B. Wiring and Safety",
+            "C. Basic Math, Numerical Reasoning, Reading Comprehension, Paper Folding, and Mechanical Reasoning",
+            "D. Physics and Chemistry"
+          ],
+          "answer": "C",
+          "explanation": "That's straight from the NNETC's official FAQ. It also says the test takes about 2.5 hours and points to GAN's study guide."
+        },
+        {
+          "question": "Are AI-generated practice questions the real test questions?",
+          "options": [
+            "A. Yes",
+            "B. Yes, if you ask for 'official' ones",
+            "C. No. They're practice in a similar style, and the answer keys should be checked",
+            "D. Only on paid plans"
+          ],
+          "answer": "C",
+          "explanation": "AI doesn't have the real test. Treat its questions as practice, and verify its math."
+        },
+        {
+          "question": "What's the best way to practice the Paper Folding section?",
+          "options": [
+            "A. With the official GAN study guide and real paper you fold and punch yourself",
+            "B. Only with a text chatbot",
+            "C. Skip it",
+            "D. Ask AI to describe the answers"
+          ],
+          "answer": "A",
+          "explanation": "Paper folding is visual. Text chatbots handle it poorly, so hands-on practice and the official guide work better."
+        }
+      ],
+      "sources": [
+        {
+          "id": "nnetc-faq",
+          "title": "Northern Nevada Electrical Training Center (IBEW Local 401 / NECA JATC): Getting Started (FAQs)",
+          "url": "https://www.northernnevadaelectricians.com/getting-started-faqs/"
+        },
+        {
+          "id": "boston-gan",
+          "title": "Boston JATC (IBEW Local 103): Current Applicants, GAN Aptitude Test info",
+          "url": "https://bostonjatc.com/current-applicants/"
+        },
+        {
+          "id": "nejatc-gan",
+          "title": "Nashville Electrical JATC (IBEW Local 429): Test Prep",
+          "url": "https://www.nejatc.org/test-prep"
+        }
+      ]
+    },
+    {
+      "id": "L19",
+      "order": 19,
+      "title": "Coding Without Coding: Building Simple Tools by Describing Them",
+      "explanation": "You don't need to learn programming to make simple tools. Chatbots can write spreadsheet formulas, small web pages, and automations from a plain-English description. Some apps can even run the code or show you a live preview. The skill is describing clearly: what the tool does, what goes in, what comes out, and an example. Then test it with real data and paste back any error message word-for-word. Ask for one small piece at a time. Safety: don't paste passwords or API keys into code you share, and don't run code you don't understand on important files. Ask the AI to explain what each part does first.",
+      "example": "'Write a Google Sheets formula that takes my video views in column B and watch time in column C and shows average watch time per view in column D, rounded to 1 decimal. Explain how to paste it in.' Or: 'Build a one-page website for my streetwear drop with a countdown timer to Dec 20 at 6pm Pacific.'",
+      "trick": "Describe the input, the output, and an example. If it breaks, paste the exact error.",
+      "prompt_template": "I don't know how to code. Build me [tool] that [what it does]. Input: [what I'll give it]. Output: [what I want back]. Example: if I enter [X], it should show [Y]. It will run in [Google Sheets / Excel / a web browser / etc.]. Give me step-by-step setup instructions for a beginner, and explain what each part does in one sentence.",
+      "quiz": [
+        {
+          "question": "What's the most important part of asking AI to build a tool?",
+          "options": [
+            "A. Clearly describing input, output, and an example",
+            "B. Using technical words",
+            "C. Asking for the longest code",
+            "D. Saying 'make an app'"
+          ],
+          "answer": "A",
+          "explanation": "Clear input, output, and examples make the request concrete, just like a 4-part prompt."
+        },
+        {
+          "question": "The code gives an error. What do you do?",
+          "options": [
+            "A. Give up",
+            "B. Say 'it's broken'",
+            "C. Paste the exact error message back to the AI and describe what you did",
+            "D. Delete everything"
+          ],
+          "answer": "C",
+          "explanation": "The exact error text tells the AI what went wrong."
+        },
+        {
+          "question": "Which is a safe habit?",
+          "options": [
+            "A. Paste your passwords into the code",
+            "B. Run any code you find",
+            "C. Share your API keys publicly",
+            "D. Ask the AI to explain what the code does before running it on important files"
+          ],
+          "answer": "D",
+          "explanation": "Understand what code does before trusting it with real data, and keep secrets out of it."
+        }
+      ],
+      "sources": [
+        {
+          "id": "openai-prompting",
+          "title": "OpenAI API docs: Prompt engineering",
+          "url": "https://developers.openai.com/api/docs/guides/prompt-engineering"
+        },
+        {
+          "id": "google-strategies",
+          "title": "Google Gemini API docs: Prompt design strategies",
+          "url": "https://ai.google.dev/gemini-api/docs/prompting-strategies"
+        }
+      ]
+    },
+    {
+      "id": "L20",
+      "order": 20,
+      "title": "Agents and Automation: AI That Does Tasks for You",
+      "explanation": "An AI agent is an AI that can take actions, not just chat. It can search the web, use apps, fill in steps, and run tasks on a schedule. Examples in December 2026: ChatGPT can run one-time or recurring scheduled tasks and monitor for changes, and other assistant apps offer similar research, reminder, and multi-step features. Feature names change often. OpenAI, for example, retired 'ChatGPT agent' and now points users to 'ChatGPT Work.' Good automation starts with a task you already do the same way every time. Do it manually in a chat first, refine the prompt until the result is right, then schedule it. Keep a human check before anything that spends money, posts publicly, or messages people. Agents can make mistakes, and you're responsible for what they do.",
+      "example": "Every Monday at 8am: 'Search for news about AI video tools and YouTube Shorts policy changes from the past 7 days. Give me 5 bullets with links, and flag anything that affects The Deep End.' Test it by hand first, then schedule it.",
+      "trick": "Do it by hand first, then automate. A human approves anything that spends, posts, or sends.",
+      "prompt_template": "Every [day/time], do this: [task]. Sources to use: [sites/apps]. Output: [format, e.g., 5 bullets with links]. Flag anything that needs my decision. Do NOT [post, buy, send messages] without asking me first. If you're unsure or a source is missing, say so instead of guessing.",
+      "quiz": [
+        {
+          "question": "What makes an AI an 'agent'?",
+          "options": [
+            "A. It has a name",
+            "B. It can take actions like searching, using apps, or running scheduled tasks, not just chat",
+            "C. It's more polite",
+            "D. It never makes mistakes"
+          ],
+          "answer": "B",
+          "explanation": "Agents act on your behalf using tools. That's powerful, which is why oversight matters."
+        },
+        {
+          "question": "What should you do before scheduling an automation?",
+          "options": [
+            "A. Schedule it right away",
+            "B. Run the task manually first and refine the prompt until the result is right",
+            "C. Make it as vague as possible",
+            "D. Give it your bank login"
+          ],
+          "answer": "B",
+          "explanation": "OpenAI's own guidance for scheduled tasks suggests running and refining the task in a chat first."
+        },
+        {
+          "question": "Which action should always need your approval?",
+          "options": [
+            "A. Summarizing news",
+            "B. Making a list",
+            "C. Spending money, posting publicly, or messaging people",
+            "D. Reading a public web page"
+          ],
+          "answer": "C",
+          "explanation": "Keep a human in the loop for anything costly, public, or hard to undo."
+        }
+      ],
+      "sources": [
+        {
+          "id": "openai-scheduled",
+          "title": "OpenAI Help Center: Scheduled tasks in ChatGPT",
+          "url": "https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt"
+        },
+        {
+          "id": "chatgpt-learn-scheduled",
+          "title": "ChatGPT Learn: Set up scheduled tasks (walkthrough)",
+          "url": "https://learn.chatgpt.com/training/walkthroughs/scheduled-tasks"
+        },
+        {
+          "id": "openai-agent-retired",
+          "title": "OpenAI Help Center: ChatGPT agent",
+          "url": "https://help.openai.com/en/articles/11752874-chatgpt-agent"
+        }
+      ]
+    }
+  ]
+}

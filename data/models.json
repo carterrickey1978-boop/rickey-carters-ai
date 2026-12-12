@@ -1,0 +1,210 @@
+{
+ "checked": "2026-12-12",
+ "source": "Prices: approved build spec (Dec 5, 2026). Model IDs: OpenRouter /api/v1/models, fetched Dec 12, 2026.",
+ "defaults": {
+  "mid": "openrouter:anthropic/claude-sonnet-5.5",
+  "top": "openrouter:anthropic/claude-fable-5.2"
+ },
+ "monthly": {
+  "mid": {
+   "light": "$3–5",
+   "heavy": "$32–53"
+  },
+  "top": {
+   "light": "$15–27",
+   "heavy": "$151–264"
+  }
+ },
+ "models": [
+  {
+   "key": "openrouter:anthropic/claude-sonnet-5.5",
+   "provider": "openrouter",
+   "id": "anthropic/claude-sonnet-5.5",
+   "label": "Claude Sonnet 5.5",
+   "tier": "mid",
+   "in": 2,
+   "out": 10,
+   "note": ""
+  },
+  {
+   "key": "openrouter:x-ai/grok-4.7",
+   "provider": "openrouter",
+   "id": "x-ai/grok-4.7",
+   "label": "Grok 4.7",
+   "tier": "mid",
+   "in": 2,
+   "out": 6,
+   "note": "Long context (≥200K tokens): $4 / $12"
+  },
+  {
+   "key": "openrouter:openai/gpt-6.2-sol",
+   "provider": "openrouter",
+   "id": "openai/gpt-6.2-sol",
+   "label": "GPT-6.2 Sol",
+   "tier": "mid",
+   "in": 2,
+   "out": 10,
+   "note": ""
+  },
+  {
+   "key": "openrouter:anthropic/claude-fable-5.2",
+   "provider": "openrouter",
+   "id": "anthropic/claude-fable-5.2",
+   "label": "Claude Fable 5.2",
+   "tier": "top",
+   "in": 8,
+   "out": 40,
+   "note": ""
+  },
+  {
+   "key": "openrouter:openai/gpt-6.2-astra",
+   "provider": "openrouter",
+   "id": "openai/gpt-6.2-astra",
+   "label": "GPT-6.2 Astra",
+   "tier": "top",
+   "in": 8,
+   "out": 40,
+   "note": ""
+  },
+  {
+   "key": "openrouter:google/gemini-4-carbon",
+   "provider": "openrouter",
+   "id": "google/gemini-4-carbon",
+   "label": "Gemini 4 Carbon",
+   "tier": "top",
+   "in": 4,
+   "out": 20,
+   "note": ""
+  },
+  {
+   "key": "openrouter:google/gemini-4-hydrogen",
+   "provider": "openrouter",
+   "id": "google/gemini-4-hydrogen",
+   "label": "Gemini 4 Hydrogen",
+   "tier": "fast",
+   "in": 1.5,
+   "out": 7.5,
+   "note": ""
+  },
+  {
+   "key": "openrouter:openai/gpt-6.1-terra",
+   "provider": "openrouter",
+   "id": "openai/gpt-6.1-terra",
+   "label": "GPT-6.1 Terra",
+   "tier": "fast",
+   "in": 1,
+   "out": 5,
+   "note": "Cached input $0.05"
+  },
+  {
+   "key": "openrouter:google/gemini-3.8-flash",
+   "provider": "openrouter",
+   "id": "google/gemini-3.8-flash",
+   "label": "Gemini 3.8 Flash",
+   "tier": "fast",
+   "in": 0.75,
+   "out": 3.75,
+   "note": "Google list price; rises to $1.50 / $7.50 on Jan 1, 2027. OpenRouter's live list showed $0.825 / $4.125 on Dec 12, 2026."
+  },
+  {
+   "key": "anthropic:claude-sonnet-5-5",
+   "provider": "anthropic",
+   "id": "claude-sonnet-5-5",
+   "label": "Claude Sonnet 5.5",
+   "tier": "mid",
+   "in": 2,
+   "out": 10,
+   "note": ""
+  },
+  {
+   "key": "anthropic:claude-fable-5-2",
+   "provider": "anthropic",
+   "id": "claude-fable-5-2",
+   "label": "Claude Fable 5.2",
+   "tier": "top",
+   "in": 8,
+   "out": 40,
+   "note": ""
+  },
+  {
+   "key": "openai:gpt-6.2-sol",
+   "provider": "openai",
+   "id": "gpt-6.2-sol",
+   "label": "GPT-6.2 Sol",
+   "tier": "mid",
+   "in": 2,
+   "out": 10,
+   "note": ""
+  },
+  {
+   "key": "openai:gpt-6.2-astra",
+   "provider": "openai",
+   "id": "gpt-6.2-astra",
+   "label": "GPT-6.2 Astra",
+   "tier": "top",
+   "in": 8,
+   "out": 40,
+   "note": ""
+  },
+  {
+   "key": "openai:gpt-6.1-terra",
+   "provider": "openai",
+   "id": "gpt-6.1-terra",
+   "label": "GPT-6.1 Terra",
+   "tier": "fast",
+   "in": 1,
+   "out": 5,
+   "note": "Cached input $0.05"
+  },
+  {
+   "key": "xai:grok-4.7",
+   "provider": "xai",
+   "id": "grok-4.7",
+   "label": "Grok 4.7",
+   "tier": "mid",
+   "in": 2,
+   "out": 6,
+   "note": "Long context (≥200K tokens): $4 / $12"
+  },
+  {
+   "key": "gemini:gemini-4-carbon",
+   "provider": "gemini",
+   "id": "gemini-4-carbon",
+   "label": "Gemini 4 Carbon",
+   "tier": "top",
+   "in": 4,
+   "out": 20,
+   "note": ""
+  },
+  {
+   "key": "gemini:gemini-4-hydrogen",
+   "provider": "gemini",
+   "id": "gemini-4-hydrogen",
+   "label": "Gemini 4 Hydrogen",
+   "tier": "fast",
+   "in": 1.5,
+   "out": 7.5,
+   "note": ""
+  },
+  {
+   "key": "gemini:gemini-3.8-flash",
+   "provider": "gemini",
+   "id": "gemini-3.8-flash",
+   "label": "Gemini 3.8 Flash",
+   "tier": "fast",
+   "in": 0.75,
+   "out": 3.75,
+   "note": "Rises to $1.50 / $7.50 on Jan 1, 2027"
+  },
+  {
+   "key": "geminifree:gemini-4-hydrogen",
+   "provider": "geminifree",
+   "id": "gemini-4-hydrogen",
+   "label": "Gemini 4 Hydrogen (free tier)",
+   "tier": "free",
+   "in": 0,
+   "out": 0,
+   "note": "Free tier: Google may use your prompts to improve its products and humans may review them. Don't paste private info."
+  }
+ ]
+}

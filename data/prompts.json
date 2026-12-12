@@ -1,0 +1,452 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Prompt Power Library",
+  "last_verified": "2026-12-05",
+  "template_count": 49,
+  "categories": [
+    {
+      "id": "research",
+      "name": "Research",
+      "count": 6
+    },
+    {
+      "id": "writing",
+      "name": "Writing",
+      "count": 6
+    },
+    {
+      "id": "content-hooks",
+      "name": "Content Hooks",
+      "count": 7
+    },
+    {
+      "id": "video-image",
+      "name": "Video & Image Generation",
+      "count": 9
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "count": 7
+    },
+    {
+      "id": "learning",
+      "name": "Learning",
+      "count": 5
+    },
+    {
+      "id": "ibew-test",
+      "name": "IBEW Local 401 Aptitude-Test Study",
+      "count": 9
+    }
+  ],
+  "templates": [
+    {
+      "category": "research",
+      "title": "Sourced Quick Answer",
+      "when_to_use": "You need a fact you'll act on or repeat publicly.",
+      "template": "Using web search, answer: [question]. Use official or primary sources first. For each key claim, give the link, quote the exact supporting sentence, and note the page's date. Label anything without a source as 'unverified'.",
+      "example_fill": "Using web search, answer: What are the current eligibility requirements to join the YouTube Partner Program?. Use official or primary sources first. For each key claim, give the link, quote the exact supporting sentence, and note the page's date. Label anything without a source as 'unverified'.",
+      "id": "P01"
+    },
+    {
+      "category": "research",
+      "title": "Explain Like I'm New",
+      "when_to_use": "Learning a new topic fast.",
+      "template": "Explain [topic] in plain English for a total beginner. Use: 1) a one-sentence definition, 2) an everyday analogy, 3) a real example related to [my world], 4) 3 common misunderstandings. Keep it under [200] words. Tell me what I should double-check.",
+      "example_fill": "Explain how the TikTok For You feed decides what to show people in plain English for a total beginner. Use: 1) a one-sentence definition, 2) an everyday analogy, 3) a real example related to posting animated comedy shorts, 4) 3 common misunderstandings. Keep it under 200 words. Tell me what I should double-check.",
+      "id": "P02"
+    },
+    {
+      "category": "research",
+      "title": "Compare Options Table",
+      "when_to_use": "Choosing between tools, products, or approaches.",
+      "template": "Compare [option A], [option B], and [option C] for [my goal]. Make a table with columns: [price, key features, best for, drawbacks, source link]. Search the web for current info and link each row's source. End with which one fits me best given [my situation], and why.",
+      "example_fill": "Compare Runway, Gemini (Omni video), and Grok Imagine for making 8-second vertical clips of my stylized animal characters. Make a table with columns: price, key features, best for, drawbacks, source link. Search the web for current info and link each row's source. End with which one fits me best given I'm a beginner with a small budget and I already have approved character images, and why.",
+      "id": "P03"
+    },
+    {
+      "category": "research",
+      "title": "Source Checker",
+      "when_to_use": "You have a claim or article and want to know if it holds up.",
+      "template": "Here is a claim: \"[claim]\" (from [where I saw it]). Search for the original or primary source. Tell me: 1) Is it accurate, partly accurate, or unsupported? 2) The best source, with link and quote. 3) What's missing or misleading. Don't guess. If you can't find a source, say so.",
+      "example_fill": "Here is a claim: \"Posting on Instagram at 3pm always gets twice the views\" (from a TikTok from a growth-hacks account). Search for the original or primary source. Tell me: 1) Is it accurate, partly accurate, or unsupported? 2) The best source, with link and quote. 3) What's missing or misleading. Don't guess. If you can't find a source, say so.",
+      "id": "P04"
+    },
+    {
+      "category": "research",
+      "title": "Summarize a Document",
+      "when_to_use": "Long article, terms of service, or PDF you need to understand.",
+      "template": "DOCUMENT:\n[paste text]\n\nSummarize the document above for [who/purpose]. Give: 5 key points, anything that affects [my situation], and any deadlines, costs, or obligations. Quote the exact lines for the most important points so I can check them.",
+      "example_fill": "DOCUMENT:\n(paste the full text of the music tool's Terms of Service here)\n\nSummarize the document above for a creator who wants to use AI-made songs in monetized YouTube videos. Give: 5 key points, anything that affects using songs in videos that earn ad revenue, and any deadlines, costs, or obligations. Quote the exact lines for the most important points so I can check them.",
+      "id": "P05"
+    },
+    {
+      "category": "research",
+      "title": "Competitor Scan",
+      "when_to_use": "Learning what similar creators or brands do.",
+      "template": "Search the web for [3 to 5] [creators/brands] similar to [mine: description]. For each, list: what they post, posting style, how they make money (only if publicly stated), and one idea I could adapt (not copy). Include links. Mark anything you're inferring as 'my guess'.",
+      "example_fill": "Search the web for 5 animated-character channels similar to The Deep End, an animated comedy series with textured, stylized animal characters, posting short-form on TikTok, Reels, and Shorts. For each, list: what they post, posting style, how they make money (only if publicly stated), and one idea I could adapt (not copy). Include links. Mark anything you're inferring as 'my guess'.",
+      "id": "P06"
+    },
+    {
+      "category": "writing",
+      "title": "Caption Pack in My Voice",
+      "when_to_use": "Writing social captions that sound like you.",
+      "template": "My past captions that did well:\n[caption 1]\n[caption 2]\n[caption 3]\nMy voice: [3 words]. Write [5] captions for [post description] for [platform]. Under [20] words each, one question to spark comments, max [2] hashtags.",
+      "example_fill": "My past captions that did well:\nThis otter has never paid rent. Respect.\nRae said 'trust me' and that was the first mistake.\nPOV: your friend 'knows a guy' for sneakers.\nMy voice: funny, chill, sarcastic. Write 5 captions for a clip where Otto loses his skateboard down a hill and acts like it was the plan for Instagram Reels. Under 20 words each, one question to spark comments, max 2 hashtags.",
+      "id": "P07"
+    },
+    {
+      "category": "writing",
+      "title": "Script Draft (Short-Form)",
+      "when_to_use": "Writing a 15 to 60 second video script.",
+      "template": "You are a short-form scriptwriter. Write a [30]-second script for [platform] about [idea]. Characters: [names + personalities]. Structure: hook (first 2 seconds), setup, twist or payoff, ending that invites a comment or follow. Format as a table: time | visual | dialogue/sound.",
+      "example_fill": "You are a short-form scriptwriter. Write a 30-second script for TikTok about Otto tries to buy limited-edition sneakers online and the site crashes. Characters: Otto (laid-back otter, never panics) and Rae (impatient raccoon, always scheming). Structure: hook (first 2 seconds), setup, twist or payoff, ending that invites a comment or follow. Format as a table: time | visual | dialogue/sound.",
+      "id": "P08"
+    },
+    {
+      "category": "writing",
+      "title": "Professional Email",
+      "when_to_use": "Pitches, collabs, emails to a business or the JATC.",
+      "template": "Write an email to [recipient + role] about [purpose]. Context: [key facts]. Tone: [professional and friendly]. Under [150] words, with a clear subject line and one clear ask. Give 2 versions: one formal, one casual.",
+      "example_fill": "Write an email to Jordan, owner of a Reno streetwear boutique about asking them to stock our hoodies on consignment. Context: 3 hoodie designs featuring The Deep End characters, $55 to $65 retail, local brand, active Instagram audience. Tone: professional and friendly. Under 150 words, with a clear subject line and one clear ask. Give 2 versions: one formal, one casual.",
+      "id": "P09"
+    },
+    {
+      "category": "writing",
+      "title": "Rewrite and Tighten",
+      "when_to_use": "You wrote something and want it sharper.",
+      "template": "Rewrite this to be [clearer / shorter / punchier] for [audience]. Keep my meaning and [specific phrase] exactly. Target length: [X words]. Then show what you cut and why in 3 bullets.\n\nTEXT:\n[paste]",
+      "example_fill": "Rewrite this to be punchier for fans aged 16 to 28. Keep my meaning and Drop day is Friday exactly. Target length: 40 words. Then show what you cut and why in 3 bullets.\n\nTEXT:\n(paste your announcement text here)",
+      "id": "P10"
+    },
+    {
+      "category": "writing",
+      "title": "Product Description",
+      "when_to_use": "Merch store listings.",
+      "template": "Write a product description for [product] for my [store type]. Details: [material, fit, sizes, price, design story]. Audience: [who]. Voice: [3 words]. Format: a 1-line headline, 2 short paragraphs, 4 bullet specs. Don't invent details I didn't give you.",
+      "example_fill": "Write a product description for the 'Otto' heavyweight hoodie for my streetwear online store. Details: heavyweight cotton, oversized fit, sizes S to 3XL, $65, embroidered otter face inspired by The Deep End. Audience: fans of the show and streetwear buyers aged 16 to 28. Voice: chill, confident, funny. Format: a 1-line headline, 2 short paragraphs, 4 bullet specs. Don't invent details I didn't give you.",
+      "id": "P11"
+    },
+    {
+      "category": "writing",
+      "title": "Bio Builder",
+      "when_to_use": "Social bios, About pages, and one-liners.",
+      "template": "Write [5] bios for my [platform] profile. Who I am: [description]. What I offer: [content/products]. Who it's for: [audience]. Must fit [character limit] characters and include [call to action]. Make each one a different style: funny, bold, mysterious, simple, story.",
+      "example_fill": "Write 5 bios for my Instagram profile. Who I am: creator of The Deep End, an animated series with stylized animal characters. What I offer: new episodes, behind-the-scenes animation, and streetwear drops. Who it's for: animation and streetwear fans aged 16 to 28. Must fit 150 characters and include New ep every Friday. Make each one a different style: funny, bold, mysterious, simple, story.",
+      "id": "P12"
+    },
+    {
+      "category": "content-hooks",
+      "title": "Hook Generator (Few-Shot)",
+      "when_to_use": "You need many opening lines for a video.",
+      "template": "Here are hooks that worked for me:\n1. [hook]\n2. [hook]\n3. [hook]\nWrite [15] new hooks for a video about [topic], in the same style. Mix types: question, bold claim, surprising fact (only true ones I provide), and 'wait for it' setups. Each under [12] words. Don't start two hooks with the same word.",
+      "example_fill": "Here are hooks that worked for me:\n1. This otter has never paid rent. Here's why.\n2. Rae had one job.\n3. Nobody warned Otto about Mondays.\nWrite 15 new hooks for a video about Rae starts a fake sneaker resale business, in the same style. Mix types: question, bold claim, surprising fact (only true ones I provide), and 'wait for it' setups. Each under 12 words. Don't start two hooks with the same word.",
+      "id": "P13"
+    },
+    {
+      "category": "content-hooks",
+      "title": "First-2-Seconds Visual Hook",
+      "when_to_use": "Planning the opening shot, not just the words.",
+      "template": "For a [length] video about [idea], suggest [5] opening visuals for the first 2 seconds that would make someone stop scrolling. For each: what's on screen, any text overlay (under 6 words), and the sound. Keep it doable with [my tools/resources].",
+      "example_fill": "For a 20-second video about Otto's first day at a real job, suggest 5 opening visuals for the first 2 seconds that would make someone stop scrolling. For each: what's on screen, any text overlay (under 6 words), and the sound. Keep it doable with AI image-to-video clips plus a free phone editing app.",
+      "id": "P14"
+    },
+    {
+      "category": "content-hooks",
+      "title": "Repurpose One Video Into Many",
+      "when_to_use": "Getting more posts from one piece of content.",
+      "template": "Here's my video's script or summary: [paste]. Turn it into: 1) 3 short clip ideas with timestamps to cut, 2) a carousel post outline (5 slides), 3) a YouTube Community or Story poll, 4) 2 caption variations for [platforms]. Keep my voice: [3 words].",
+      "example_fill": "Here's my video's script or summary: (paste your episode script or a summary here). Turn it into: 1) 3 short clip ideas with timestamps to cut, 2) a carousel post outline (5 slides), 3) a YouTube Community or Story poll, 4) 2 caption variations for TikTok and Instagram. Keep my voice: funny, chill, sarcastic.",
+      "id": "P15"
+    },
+    {
+      "category": "content-hooks",
+      "title": "Weekly Content Calendar",
+      "when_to_use": "Planning a consistent posting schedule.",
+      "template": "Make a [2]-week content calendar for [platforms]. My content pillars: [pillar 1, 2, 3]. I can post [X] times per week, and I have [hours] per week to create. Table columns: day | platform | pillar | idea | hook | format | time needed. Balance the pillars, and include one experiment per week.",
+      "example_fill": "Make a 2-week content calendar for TikTok, Instagram Reels, and YouTube Shorts. My content pillars: Deep End episodes, behind-the-scenes animation, streetwear drops. I can post 5 times per week, and I have 10 per week to create. Table columns: day | platform | pillar | idea | hook | format | time needed. Balance the pillars, and include one experiment per week.",
+      "id": "P16"
+    },
+    {
+      "category": "content-hooks",
+      "title": "Analytics Pattern Finder",
+      "when_to_use": "You have stats and want to know what's working.",
+      "template": "Here are stats for my last [N] posts: [paste: hook/title, length, views, avg watch time/retention, shares, comments, follows]. Find patterns that separate the top 3 from the bottom 3. Suggest [3] experiments that each change one variable, and the metric to watch. Point out where the sample is too small to be sure.",
+      "example_fill": "Here are stats for my last 12 posts: (paste a row per post: hook/title, length, views, average watch time or retention, shares, comments, follows). Find patterns that separate the top 3 from the bottom 3. Suggest 3 experiments that each change one variable, and the metric to watch. Point out where the sample is too small to be sure.",
+      "id": "P17"
+    },
+    {
+      "category": "content-hooks",
+      "title": "Comment Reply Bank",
+      "when_to_use": "Engaging with comments quickly while staying genuine.",
+      "template": "Here are recent comments on my post: [paste]. Draft a short reply for each in my voice ([3 words]). Where it fits naturally, ask a question back to keep the conversation going. Flag any comment that's negative or needs a personal answer from me instead of a template.",
+      "example_fill": "Here are recent comments on my post: (paste 10 to 20 recent comments here). Draft a short reply for each in my voice (funny, warm, chill). Where it fits naturally, ask a question back to keep the conversation going. Flag any comment that's negative or needs a personal answer from me instead of a template.",
+      "id": "P18"
+    },
+    {
+      "category": "content-hooks",
+      "title": "Series and Trend Fit Check",
+      "when_to_use": "Deciding if a trend or format fits your brand.",
+      "template": "I'm considering this trend or format: [describe, with link if available]. My brand: [description + audience]. Tell me: 1) whether it fits and why, 2) 3 ways to put my own spin on it, 3) any risks (copyright on sounds, brand mismatch, platform rules). Don't assume trend details I didn't describe.",
+      "example_fill": "I'm considering this trend or format: a 'POV: you're the new guy at work' format where the creator acts out awkward first days. My brand: The Deep End: comedy shorts with stylized animal characters, audience aged 16 to 28. Tell me: 1) whether it fits and why, 2) 3 ways to put my own spin on it, 3) any risks (copyright on sounds, brand mismatch, platform rules). Don't assume trend details I didn't describe.",
+      "id": "P19"
+    },
+    {
+      "category": "video-image",
+      "title": "Character Sheet (Image)",
+      "when_to_use": "Locking in a consistent look for a character.",
+      "template": "Character design sheet of [character: species, personality], [style, e.g., stylized 3D animation, textured felt-like fur], wearing [outfit], shown in [front view, side view, back view, 3 facial expressions], neutral light-gray background, even studio lighting, [color palette].",
+      "example_fill": "Character design sheet of Otto, a laid-back river otter who never panics, stylized 3D animation, textured felt-like fur, wearing an oversized cream hoodie and chunky white sneakers, shown in front view, side view, back view, plus happy, annoyed, and surprised expressions, neutral light-gray background, even studio lighting, warm cream, teal, and burnt orange.",
+      "notes": "Save the exact wording and reuse it word-for-word. Use your tool's reference-image or edit features for consistency.",
+      "id": "P20"
+    },
+    {
+      "category": "video-image",
+      "title": "Thumbnail Concept",
+      "when_to_use": "YouTube thumbnails or cover images.",
+      "template": "[Subject] with [exaggerated expression] [doing action], [style], bold simple composition, subject on the [left/right] third, empty space on the [other side] for text, high contrast [colors], [16:9].",
+      "example_fill": "Otto the otter with a shocked, wide-eyed expression holding a melting ice cream cone, stylized 3D animation with textured fur, bold simple composition, subject on the left third, empty space on the right for text, high contrast teal and orange, 16:9.",
+      "notes": "Add text yourself in an editor if the generator garbles lettering.",
+      "id": "P21"
+    },
+    {
+      "category": "video-image",
+      "title": "Merch Mockup",
+      "when_to_use": "Previewing a streetwear design before printing.",
+      "template": "Product photo of a [garment, color] with [design description] printed on the [front/back], [flat lay / worn by a model / on a hanger], [setting], soft natural light, realistic fabric texture, [aspect ratio].",
+      "example_fill": "Product photo of a heavyweight hoodie, black with a small embroidered otter face printed on the front, flat lay, on a concrete floor, soft natural light, realistic fabric texture, 4:5.",
+      "notes": "Mockups are for previews. Final print files should come from your own design files.",
+      "id": "P22"
+    },
+    {
+      "category": "video-image",
+      "title": "Precise Image Edit",
+      "when_to_use": "Changing one thing in an image without wrecking the rest.",
+      "template": "Edit this image. Keep [everything that must stay the same: character face, pose, colors, background]. Change only [one thing] to [new version]. Don't add new objects or text.",
+      "example_fill": "Edit this image. Keep Otto's face, pose, fur texture, and the rooftop background. Change only the hoodie color to forest green. Don't add new objects or text.",
+      "id": "P23"
+    },
+    {
+      "category": "video-image",
+      "title": "Text-to-Video Shot",
+      "when_to_use": "Making a clip from a description.",
+      "template": "[Camera shot/angle] of [subject + look] [action] in [environment]. [Lighting], [mood/style]. Camera: [movement, e.g., slow push-in / handheld / static]. [Length] seconds, [9:16 or 16:9].",
+      "example_fill": "Low-angle tracking shot of Otto, a laid-back river otter (stylized 3D animation, textured felt-like fur, oversized cream hoodie, chunky white sneakers) skateboarding down the street, hoodie strings flapping in a neon-lit downtown street at night. Neon reflections on wet pavement, playful and cinematic. Camera: smooth follow from behind, then slight swing to the side. 8 seconds, 9:16.",
+      "id": "P24"
+    },
+    {
+      "category": "video-image",
+      "title": "Image-to-Video Animate",
+      "when_to_use": "Bringing an approved character image to life consistently.",
+      "template": "Using my uploaded image as the first frame: [subject] [specific motion]. [Background motion, e.g., leaves drifting]. Camera: [movement]. Keep the character's design, colors, and proportions unchanged. [Length] seconds.",
+      "example_fill": "Using my uploaded image as the first frame: Otto turns his head toward the camera and slowly grins. Neon signs flicker in the background. Camera: slow push-in. Keep the character's design, colors, and proportions unchanged. 5 seconds.",
+      "id": "P25"
+    },
+    {
+      "category": "video-image",
+      "title": "Shot List / Storyboard",
+      "when_to_use": "Planning a multi-shot scene before generating clips.",
+      "template": "Turn this scene into a shot list for AI video generation: [scene description]. For each shot: shot number, camera angle and movement, what happens (one action per shot), duration ([3 to 8] seconds), and a ready-to-paste video prompt. Keep character descriptions identical across shots: [paste character descriptions].",
+      "example_fill": "Turn this scene into a shot list for AI video generation: Otto and Rae race to a sneaker store before it opens, only to find a line wrapped around the block. For each shot: shot number, camera angle and movement, what happens (one action per shot), duration (3 to 8 seconds), and a ready-to-paste video prompt. Keep character descriptions identical across shots: Otto, a laid-back river otter (stylized 3D animation, textured felt-like fur, oversized cream hoodie, chunky white sneakers); Rae, an impatient raccoon, stylized 3D animation with textured fur, red windbreaker, backwards cap.",
+      "id": "P26"
+    },
+    {
+      "category": "video-image",
+      "title": "Theme Music / Sound Brief",
+      "when_to_use": "Generating music or a sound bed with Suno or Eleven Music.",
+      "template": "Style: [genre], [mood], [2 to 3 instruments], [tempo/BPM], [vocals or instrumental]. Length: about [X] seconds. Use: [intro / background under dialogue]. Avoid naming real artists. Describe the sound instead.",
+      "example_fill": "Style: lo-fi hip hop, laid-back and playful, warm bass, whistled melody, vinyl crackle, 85 BPM, instrumental. Length: about 20 seconds. Use: intro. Avoid naming real artists. Describe the sound instead.",
+      "notes": "Check the tool's commercial-use terms for your plan before monetizing.",
+      "id": "P27"
+    },
+    {
+      "category": "video-image",
+      "title": "Character Voice Line",
+      "when_to_use": "Voicing a line with a text-to-speech tool (ElevenLabs etc.).",
+      "template": "Character: [name], [age/vibe], [accent if any]. Emotion: [emotion]. Pace: [slow/normal/fast]. Line: \"[dialogue]\". Give me [3] alternate wordings of the line that fit the character, so I can test which sounds best.",
+      "example_fill": "Character: Otto, mid-20s, laid-back, none. Emotion: fake-calm panic. Pace: slow. Line: \"Nah, I'm good. Totally good. Is the building on fire?\". Give me 3 alternate wordings of the line that fit the character, so I can test which sounds best.",
+      "notes": "Use only your own voice, a designed or stock voice, or a voice you have explicit permission to use.",
+      "id": "P28"
+    },
+    {
+      "category": "business",
+      "title": "Pricing Calculator",
+      "when_to_use": "Setting a price for merch or services.",
+      "template": "I sell [product]. Cost per unit: [$], shipping/fees: [$], price options: [$A, $B]. Make a table showing profit per unit and margin % at each price, and how many units I'd need to sell to make [$goal] profit. Show the formulas. List assumptions I should double-check.",
+      "example_fill": "I sell heavyweight hoodies. Cost per unit: $22, shipping/fees: $6, price options: $55, $65. Make a table showing profit per unit and margin % at each price, and how many units I'd need to sell to make $2,000 profit. Show the formulas. List assumptions I should double-check.",
+      "id": "P29"
+    },
+    {
+      "category": "business",
+      "title": "One-Page Business Plan",
+      "when_to_use": "Getting a clear plan for a brand or product line.",
+      "template": "Write a one-page plan for [business]. Include: what I sell, who buys it, why they'd choose me, how I reach them (channels), how I make money (revenue streams), costs, 3 goals for the next 90 days, and the biggest risks. My info: [details]. Mark anything you assumed.",
+      "example_fill": "Write a one-page plan for The Deep End media brand. Include: what I sell, who buys it, why they'd choose me, how I reach them (channels), how I make money (revenue streams), costs, 3 goals for the next 90 days, and the biggest risks. My info: animated shorts on TikTok, Reels, and YouTube Shorts; a streetwear line featuring the characters; goal is to grow the audience and launch 2 drops a year; small budget; I do most of the work myself. Mark anything you assumed.",
+      "id": "P30"
+    },
+    {
+      "category": "business",
+      "title": "Sponsorship Pitch",
+      "when_to_use": "Reaching out to brands for paid deals.",
+      "template": "Write a sponsorship pitch email to [brand] from me, [creator description]. My audience: [size, age, platforms, engagement if known]. Idea: [how the brand fits into my content]. Under [150] words, one clear ask, and a subject line. Only use stats I gave you.",
+      "example_fill": "Write a sponsorship pitch email to a sneaker-cleaning brand from me, creator of The Deep End, an animated comedy series. My audience: (your real follower counts), mostly ages 16 to 28, on TikTok and Instagram. Idea: an episode where Otto tries to rescue his ruined sneakers before a date. Under 150 words, one clear ask, and a subject line. Only use stats I gave you.",
+      "id": "P31"
+    },
+    {
+      "category": "business",
+      "title": "Revenue Streams Brainstorm",
+      "when_to_use": "Finding ways to monetize.",
+      "template": "List [10] ways a [type of creator/brand] like me could make money. For each: how it works, what I need first (audience size, tools, money), effort level, and an official link if it's a platform program. Search the web for current platform requirements and cite them.",
+      "example_fill": "List 10 ways a animated-series creator who also sells streetwear like me could make money. For each: how it works, what I need first (audience size, tools, money), effort level, and an official link if it's a platform program. Search the web for current platform requirements and cite them.",
+      "id": "P32"
+    },
+    {
+      "category": "business",
+      "title": "Launch Checklist",
+      "when_to_use": "Planning a product drop or channel launch.",
+      "template": "Create a launch checklist for [launch] on [date]. Break it into: 4 weeks before, 2 weeks before, 1 week before, launch day, and 1 week after. Include content, inventory/tech, announcements, and how I'll measure success. Format as checkboxes.",
+      "example_fill": "Create a launch checklist for my winter hoodie drop on December 20. Break it into: 4 weeks before, 2 weeks before, 1 week before, launch day, and 1 week after. Include content, inventory/tech, announcements, and how I'll measure success. Format as checkboxes.",
+      "id": "P33"
+    },
+    {
+      "category": "business",
+      "title": "Contract Plain-English Summary",
+      "when_to_use": "Understanding a deal before talking to a professional.",
+      "template": "CONTRACT:\n[paste]\n\nExplain this contract in plain English: what I must do, what they must do, payment terms, who owns the content, exclusivity, how to cancel, and anything unusual or risky. Quote the exact clauses. List questions I should ask a lawyer. This is not legal advice.",
+      "example_fill": "CONTRACT:\n(paste the full brand-deal contract here)\n\nExplain this contract in plain English: what I must do, what they must do, payment terms, who owns the content, exclusivity, how to cancel, and anything unusual or risky. Quote the exact clauses. List questions I should ask a lawyer. This is not legal advice.",
+      "notes": "Always have a qualified professional review important contracts.",
+      "id": "P34"
+    },
+    {
+      "category": "business",
+      "title": "Customer Feedback Analyzer",
+      "when_to_use": "Making sense of reviews, DMs, or comments.",
+      "template": "Here are [N] customer comments/reviews: [paste]. Group them into themes, count how many fall in each, quote 1 example per theme, and suggest the top 3 fixes or opportunities. Point out anything you can't conclude from this little data.",
+      "example_fill": "Here are 40 customer comments/reviews: (paste customer comments from your last merch drop here). Group them into themes, count how many fall in each, quote 1 example per theme, and suggest the top 3 fixes or opportunities. Point out anything you can't conclude from this little data.",
+      "id": "P35"
+    },
+    {
+      "category": "learning",
+      "title": "Personal Tutor",
+      "when_to_use": "Learning any skill step by step.",
+      "template": "You are a patient tutor. Teach me [skill/topic]. My current level: [describe]. Teach one small concept at a time, check my understanding with a question, and wait for my answer before moving on. Use examples from [my interests].",
+      "example_fill": "You are a patient tutor. Teach me how pacing and cuts work in video editing. My current level: total beginner; I've never used an editing app. Teach one small concept at a time, check my understanding with a question, and wait for my answer before moving on. Use examples from animated comedy shorts.",
+      "id": "P36"
+    },
+    {
+      "category": "learning",
+      "title": "Quiz Me",
+      "when_to_use": "Testing yourself on something you studied.",
+      "template": "Quiz me on [topic] with [10] questions, one at a time. Mix multiple choice and short answer. After each answer, tell me if I'm right and explain briefly. At the end, give my score and list my weak spots.",
+      "example_fill": "Quiz me on the 4-part prompt and few-shot prompting with 10 questions, one at a time. Mix multiple choice and short answer. After each answer, tell me if I'm right and explain briefly. At the end, give my score and list my weak spots.",
+      "id": "P37"
+    },
+    {
+      "category": "learning",
+      "title": "Feynman Check",
+      "when_to_use": "Making sure you really understand something.",
+      "template": "I'm going to explain [topic] in my own words. Point out what I got right, what I got wrong or left out, and ask me one follow-up question to test deeper understanding. My explanation: [your explanation]",
+      "example_fill": "I'm going to explain why AI chatbots hallucinate in my own words. Point out what I got right, what I got wrong or left out, and ask me one follow-up question to test deeper understanding. My explanation: It predicts the next word based on patterns, so when it doesn't really know, it can still produce something that sounds right but isn't.",
+      "id": "P38"
+    },
+    {
+      "category": "learning",
+      "title": "Study Plan Builder",
+      "when_to_use": "Creating a schedule toward a goal or test date.",
+      "template": "Build a study plan for [goal] by [date]. I can study [X hours] on [days]. My weak areas: [list]. Break it into weekly goals and daily sessions (topic, activity, minutes). Include review days and practice tests. Keep it realistic.",
+      "example_fill": "Build a study plan for my electrical apprenticeship aptitude test by February 1. I can study 1 hour on weekdays, plus 2 hours on Saturdays. My weak areas: fractions, reading speed, paper folding. Break it into weekly goals and daily sessions (topic, activity, minutes). Include review days and practice tests. Keep it realistic.",
+      "id": "P39"
+    },
+    {
+      "category": "learning",
+      "title": "Mistake Explainer",
+      "when_to_use": "You got something wrong and want to understand why.",
+      "template": "Here's a problem and my answer: [problem] / My answer: [answer]. Don't just give the right answer. Find the exact step where my thinking went wrong, explain why, then give me 2 similar problems to try.",
+      "example_fill": "Here's a problem and my answer: 3/4 + 2/3 / My answer: 5/7. Don't just give the right answer. Find the exact step where my thinking went wrong, explain why, then give me 2 similar problems to try.",
+      "id": "P40"
+    },
+    {
+      "category": "ibew-test",
+      "title": "Basic Math Drill (No Calculator)",
+      "when_to_use": "Practicing the Basic Math section: whole numbers, fractions, decimals, percents.",
+      "template": "You are a patient math tutor. Give me [10] practice problems on [fractions / decimals / percents / mixed] at a [beginner/intermediate] level, styled like a basic-math section of an apprenticeship aptitude test. No calculator. Give them ONE at a time and wait for my answer. Then show the correct answer step by step. Give fractions in lowest terms. Before showing each answer, double-check your arithmetic. At the end, list what I should review.",
+      "example_fill": "You are a patient math tutor. Give me 10 practice problems on mixed fractions, decimals, and percents at a beginner level, styled like a basic-math section of an apprenticeship aptitude test. No calculator. Give them ONE at a time and wait for my answer. Then show the correct answer step by step. Give fractions in lowest terms. Before showing each answer, double-check your arithmetic. At the end, list what I should review.",
+      "notes": "Practice only. These are not official test questions. Check AI answer keys. Confirm current test details with the Northern Nevada Electrical Training Center (775-358-4301, apply@401jatc.org).",
+      "id": "P41"
+    },
+    {
+      "category": "ibew-test",
+      "title": "Numerical Reasoning: Number Series",
+      "when_to_use": "Practicing pattern and number-series questions.",
+      "template": "Give me [10] number-series practice questions (find the next number) from easy to hard, each with 5 answer choices. ONE at a time. After I answer, explain the pattern in plain words. Verify that each series has only one correct answer before showing it. Then give me a tip for spotting that type of pattern faster.",
+      "example_fill": "Give me 10 number-series practice questions (find the next number) from easy to hard, each with 5 answer choices. ONE at a time. After I answer, explain the pattern in plain words. Verify that each series has only one correct answer before showing it. Then give me a tip for spotting that type of pattern faster.",
+      "notes": "Practice only. These are not official test questions. Check AI answer keys. Confirm current test details with the Northern Nevada Electrical Training Center (775-358-4301, apply@401jatc.org).",
+      "id": "P42"
+    },
+    {
+      "category": "ibew-test",
+      "title": "Reading Comprehension Practice",
+      "when_to_use": "Practicing reading short passages and answering questions about them.",
+      "template": "Write a short original passage ([150 to 250] words) on a [technical/workplace/safety] topic at about a high-school reading level. Then ask me [4] multiple-choice questions (main idea, detail, inference, vocabulary in context). ONE at a time. After each answer, point to the sentence in the passage that proves the right answer.",
+      "example_fill": "Write a short original passage (150 to 250 words) on a job-site electrical safety topic at about a high-school reading level. Then ask me 4 multiple-choice questions (main idea, detail, inference, vocabulary in context). ONE at a time. After each answer, point to the sentence in the passage that proves the right answer.",
+      "notes": "Practice only. These are not official test questions. Check AI answer keys. Confirm current test details with the Northern Nevada Electrical Training Center (775-358-4301, apply@401jatc.org).",
+      "id": "P43"
+    },
+    {
+      "category": "ibew-test",
+      "title": "Mechanical Reasoning Concepts",
+      "when_to_use": "Learning levers, pulleys, gears, and basic physics ideas used in mechanical-reasoning questions.",
+      "template": "Teach me the basic idea of [levers / pulleys / gears / inclined planes / balance and weight] in plain English with an everyday example. Then give me [5] practice questions described clearly in words (no images needed), one at a time, and explain each answer. Tell me which concepts are best practiced with diagrams from an official study guide.",
+      "example_fill": "Teach me the basic idea of gears in plain English with an everyday example. Then give me 5 practice questions described clearly in words (no images needed), one at a time, and explain each answer. Tell me which concepts are best practiced with diagrams from an official study guide.",
+      "notes": "Practice only. These are not official test questions. Check AI answer keys. Confirm current test details with the Northern Nevada Electrical Training Center (775-358-4301, apply@401jatc.org).",
+      "id": "P44"
+    },
+    {
+      "category": "ibew-test",
+      "title": "Paper Folding Coach (Hands-On)",
+      "when_to_use": "Building the spatial skill for paper-folding questions. Text chatbots are weak at visual puzzles, so this one coaches you through doing it with real paper.",
+      "template": "I'm practicing paper-folding puzzles (a sheet is folded, a hole is punched, then you picture it unfolded). Give me [5] step-by-step exercises I can do with real paper and a hole punch or pen: describe the folds and punch location in simple words, have me predict the hole pattern, then tell me to unfold and check. Give me tips for mentally 'unfolding' (mirror each fold line). Don't describe the answer until I say I've checked.",
+      "example_fill": "I'm practicing paper-folding puzzles (a sheet is folded, a hole is punched, then you picture it unfolded). Give me 5 step-by-step exercises I can do with real paper and a hole punch or pen: describe the folds and punch location in simple words, have me predict the hole pattern, then tell me to unfold and check. Give me tips for mentally 'unfolding' (mirror each fold line). Don't describe the answer until I say I've checked.",
+      "notes": "Practice only. These are not official test questions. Check AI answer keys. Confirm current test details with the Northern Nevada Electrical Training Center (775-358-4301, apply@401jatc.org). Use the official GAN study guide for real-style diagrams.",
+      "id": "P45"
+    },
+    {
+      "category": "ibew-test",
+      "title": "Algebra Refresher",
+      "when_to_use": "Refreshing Algebra I. Local 401 requires one year of high-school Algebra I to apply, and some IBEW JATCs still use the older algebra-and-reading test.",
+      "template": "Teach me [topic: solving equations / order of operations / ratios and proportions / exponents / formulas] from scratch, one concept at a time, with a worked example. Then give me [5] practice problems ONE at a time, check my answers, and explain mistakes step by step. Double-check your math before you show answers.",
+      "example_fill": "Teach me solving one-step and two-step equations from scratch, one concept at a time, with a worked example. Then give me 5 practice problems ONE at a time, check my answers, and explain mistakes step by step. Double-check your math before you show answers.",
+      "notes": "Practice only. These are not official test questions. Check AI answer keys. Confirm current test details with the Northern Nevada Electrical Training Center (775-358-4301, apply@401jatc.org).",
+      "id": "P46"
+    },
+    {
+      "category": "ibew-test",
+      "title": "Timed Practice Set and Review",
+      "when_to_use": "Simulating test pressure and finding weak spots.",
+      "template": "Make a practice set of [20] questions mixing [basic math, number series, reading comprehension, mechanical reasoning], in the style of an apprenticeship aptitude test. Number them, give 4 to 5 choices each, and DON'T show answers. I'll time myself for [X] minutes and send my answers. Then grade me, explain every miss, and tell me which section to focus on this week. These are practice questions, not real ones.",
+      "example_fill": "Make a practice set of 20 questions mixing basic math, number series, reading comprehension, mechanical reasoning, in the style of an apprenticeship aptitude test. Number them, give 4 to 5 choices each, and DON'T show answers. I'll time myself for 25 minutes and send my answers. Then grade me, explain every miss, and tell me which section to focus on this week. These are practice questions, not real ones.",
+      "notes": "Practice only. These are not official test questions. Check AI answer keys. Confirm current test details with the Northern Nevada Electrical Training Center (775-358-4301, apply@401jatc.org). Official section time limits aren't published by Local 401. Set your own practice timer.",
+      "id": "P47"
+    },
+    {
+      "category": "ibew-test",
+      "title": "8-Week Study Plan",
+      "when_to_use": "Organizing prep around the five sections Local 401 lists.",
+      "template": "Build me a [8]-week study plan for an electrical apprenticeship aptitude test with these sections: Basic Math, Numerical Reasoning, Reading Comprehension, Paper Folding, Mechanical Reasoning. I can study [hours/day] on [days]. Weakest areas: [list]. Include the official GAN study guide as the main resource, AI practice sessions, hands-on paper folding, weekly mixed practice sets, and review days. Table format: week | focus | daily tasks | checkpoint.",
+      "example_fill": "Build me a 8-week study plan for an electrical apprenticeship aptitude test with these sections: Basic Math, Numerical Reasoning, Reading Comprehension, Paper Folding, Mechanical Reasoning. I can study 1 hour/day on weekdays, plus 2 hours on Saturdays. Weakest areas: fractions, paper folding. Include the official GAN study guide as the main resource, AI practice sessions, hands-on paper folding, weekly mixed practice sets, and review days. Table format: week | focus | daily tasks | checkpoint.",
+      "notes": "Practice only. These are not official test questions. Check AI answer keys. Confirm current test details with the Northern Nevada Electrical Training Center (775-358-4301, apply@401jatc.org).",
+      "id": "P48"
+    },
+    {
+      "category": "ibew-test",
+      "title": "Personal Experience Form Prep",
+      "when_to_use": "Preparing to describe your work history. Local 401's scored application includes a written Personal Experience Form and the aptitude test; the official FAQ does not list an oral interview.",
+      "template": "Help me prepare for the written Personal Experience Form for an electrical apprenticeship application. My background: [jobs, school, skills, tools used, certifications, volunteer work]. 1) Help me list experiences that show reliability, mechanical/hands-on skill, safety awareness, teamwork, and learning ability. 2) Turn each into a clear, honest 2 to 3 sentence description. Don't invent or exaggerate anything. Ask me questions if you need details.",
+      "example_fill": "Help me prepare for the written Personal Experience Form for an electrical apprenticeship application. My background: 3 years of warehouse work (forklift certified), built my own PCs, run a small streetwear business, high school diploma with Algebra I. 1) Help me list experiences that show reliability, mechanical/hands-on skill, safety awareness, teamwork, and learning ability. 2) Turn each into a clear, honest 2 to 3 sentence description. Don't invent or exaggerate anything. Ask me questions if you need details.",
+      "notes": "Be truthful. The JATC may verify experience. Local 401's official FAQ describes a written Personal Experience Form and the aptitude test, not an oral interview.",
+      "id": "P49"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self'; img-src 'self' data: blob:; media-src 'self' blob:; font-src 'self'; connect-src 'self' https://openrouter.ai https://api.groq.com https://api.anthropic.com https://api.openai.com https://api.x.ai https://generativelanguage.googleapis.com https://api.tavily.com https://huggingface.co https://*.huggingface.co https://*.hf.co https://raw.githubusercontent.com; worker-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0e18">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Rickey's AI">
+<title>Rickey Carter's AI</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="js/app.js"><\/script>
+</head>
+<body>
+<div id="gate" class="gate" hidden></div>
+<div id="shell" class="shell" hidden>
+  <header class="top">
+    <div class="brand"><img src="icons/icon-192.png" alt=""><div><b>Rickey Carter's AI</b><small id="status">Ready</small></div></div>
+    <div class="topbtns"><span id="offBadge" class="badge warn" hidden>Offline · small model</span>
+      <button id="lockBtn" class="icon" aria-label="Lock">🔒</button><button id="setBtn" class="icon" aria-label="Settings">⚙︎</button></div>
+  </header>
+  <main id="main">
+    <section id="v-chat" class="view chat"></section>
+    <section id="v-wealth" class="view" hidden></section>
+    <section id="v-learn" class="view" hidden></section>
+    <section id="v-apps" class="view" hidden></section>
+    <section id="v-brief" class="view" hidden></section>
+    <section id="v-settings" class="view" hidden></section>
+  </main>
+  <nav class="tabs" id="tabs">
+    <button data-v="chat" class="on"><span>💬</span>Chat</button>
+    <button data-v="wealth"><span>💰</span>Wealth</button>
+    <button data-v="learn"><span>🎓</span>Learn</button>
+    <button data-v="apps"><span>📱</span>App Mastery</button>
+    <button data-v="brief"><span>📰</span>Briefing</button>
+  </nav>
+</div>
+<div id="sheet" class="sheet" hidden><div class="sheetbox" id="sheetbox"></div></div>
+<div id="toast" class="toast" hidden></div>
+</body>
+</html>
