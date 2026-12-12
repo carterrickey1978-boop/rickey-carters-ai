@@ -3,7 +3,7 @@ import * as V from './vault.js';
 import * as B from './brain.js';
 import * as Voice from './voice.js';
 import * as Off from './offline.js';
-export const VERSION='2026.12.12-2';
+export const VERSION='2026.12.12-3';
 const $=s=>document.querySelector(s);const LS=localStorage;
 function h(tag,a={},...kids){const e=document.createElement(tag);for(const k in a){const v=a[k];if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='html')e.innerHTML=v;else if(k.startsWith('on'))e.addEventListener(k.slice(2),v);else if(v===true)e.setAttribute(k,'');else e.setAttribute(k,v)}
   for(const c of kids.flat()){if(c==null||c===false)continue;e.append(c.nodeType?c:document.createTextNode(String(c)))}return e}

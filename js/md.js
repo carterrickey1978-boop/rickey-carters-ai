@@ -4,7 +4,7 @@ function inline(t){const codes=[];t=t.replace(/\x60([^\x60]+)\x60/g,(m,c)=>{code
 t=esc(t);
 t=t.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,(m,a,u)=>'<a href="'+u+'" target="_blank" rel="noopener noreferrer">'+a+'</a>');
 t=t.replace(/(^|[\s(])(https?:\/\/[^\s<)]+[^\s<).,;:])/g,(m,p,u)=>p+'<a href="'+u+'" target="_blank" rel="noopener noreferrer">'+u+'</a>');
-t=t.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g,'$1<em>$2</em>');
+t=t.replace(/\*\*([^*]+)\*\*/g,'<strong>$1</strong>').replace(/(^|[^*\w])\*([^*\s][^*]*?)\*(?!\w)/g,'$1<em>$2</em>').replace(/(^|[\s(])_([^_\n]+?)_(?=[\s).,;:!?]|$)/g,'$1<em>$2</em>');
 return t.replace(/\u0000(\d+)\u0000/g,(m,i)=>'<code>'+esc(codes[+i])+'</code>')}
 const row=s=>s.trim().replace(/^\|/,'').replace(/\|$/,'').split(/(?<!\\)\|/).map(c=>c.trim().replace(/\\\|/g,'|'));
 const isList=l=>/^\s*([-*+]|\d+[.)])\s+/.test(l);
